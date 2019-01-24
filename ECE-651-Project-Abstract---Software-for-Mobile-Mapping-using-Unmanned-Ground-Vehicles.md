@@ -1,10 +1,8 @@
-# Software for Mobile Mapping using Unmanned Ground Vehicles
-
-## Abstract
+# Abstract
 
 The Structural Dynamics Identification and Control Lab (SDIC) research group is currently in the process of developing software for mobile mapping using unmanned ground vehicles. Our course project aims to build upon on this work with three main thrusts: the definition of an optimal development workflow, revisiting of existing code, and continual development.
 
-### 1) Development workflow:
+## 1) Development workflow:
 
 The existing development workflow contains several issues which inhibits productivity and collaboration. A lack of a unified repository and standardized styling or coding conventions often results in inconsistencies during the collaboration process. Furthermore, the lack of a formal code review process and unit testing makes it difficult to ensure a specified level of quality and reliability is met. 
 
@@ -18,11 +16,11 @@ The goal is to define a development workflow that facilitates ease of collaborat
 
 The above tasks will be implemented on a test repository to validate that each component is functioning as intended as well as to decide on specific requirements for checks (e.g., hard vs. soft requirements for automatic PR checks). 
 
-### 2) Existing code:
+## 2) Existing code:
 
 In conjunction with the task of defining a new development workflow, existing code will be revisited in order to implement the previously defined features, once they have been validated on the test repository. Core components that would benefit from unit testing will be identified. In addition, areas in which refactoring could facilitate future development will be identified and addressed (e.g., moving useful functionality into a common library, following common code conventions, etc.). 
 
-### 3) Continued development:
+## 3) Continued development:
 
 In tandem with tasks 1 and 2, the group will continue working on developing mapping software. Specifically, the development of a 3D mapping and map processing stack will be the primary focus over the course of this term. Specific tasks in relation to this include:
 
