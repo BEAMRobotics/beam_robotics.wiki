@@ -1,0 +1,1 @@
+- Provide information in regards to hardware/software compatibility
