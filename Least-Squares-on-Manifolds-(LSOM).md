@@ -1,5 +1,4 @@
-# lsom
-Least Squares on Manifolds
+# TO BE EDIITED #
 
 This repo contains matlab code which can be used to solve optimization problems where paramters are manifold quantities, such as extrinsic calibration problems.  The code is currently a work-in-progress.
 
