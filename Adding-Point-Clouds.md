@@ -1,5 +1,3 @@
-# Adding Point Clouds
-
 The following are instructions for adding point clouds. 
 
 High level overview:
