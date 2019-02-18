@@ -25,3 +25,7 @@ The following process should be used to synchronize the system clock.
 - ldattach 18 /dev/ttySX
 
 5) For debugging, you can run sudo gpsmon in terminal to check that GPRMC NMEA string & PPS are both being registered
+
+*Author: Nick Charron*
+
+*Last Edited: 18 Feb 2019*
