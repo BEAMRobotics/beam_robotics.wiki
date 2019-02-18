@@ -35,3 +35,7 @@ The above actions must be performed every time the connected computer or network
     - Port 2369
 - See config_eth in lidar_to_lidar_calibration
 2. Ensure that the port number is set correctly in the launch file as well as on the web server of the lidar (enter IP address of Lidar into the browser when you are connected to the sensor to view web server settings)
+
+Author: Nick Charron
+
+Last Edited: 18 Feb 2019
