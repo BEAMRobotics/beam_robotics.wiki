@@ -90,3 +90,6 @@ Summary: if you set /use_sim_time to true before launching anything, you need to
 - If you initialize the ros time before this param is set to true, your ros time
 will be set to the wall time.
 - If you initialize ros time after always be set to the wall time until you restart your ros master (roscore). You want to make sure you start a roscore, then set this param to true (preferably in a launch file) before you initialize ros time inside any nodes (see next section).
+
+Author: Nick Charron
+Last Edited: 18 Feb 2019
