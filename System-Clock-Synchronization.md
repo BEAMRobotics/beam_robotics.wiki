@@ -10,7 +10,8 @@ The following process should be used to synchronize the system clock.
 - Pin 2 (RX pin) gets TX signal
 - Pin 1 (DCD pin) gets PPS signal
 
-3. In the chrony.conf file from the wave lab, change the reference clock lines to match their github instructions. The chrony.conf file gets copied into /etc/chrony/chrony.conf. In addition:
+3. In the chrony.conf file from the wave lab, change the reference clock lines to match their github instructions. Additionally:
+- copy chrony.conf into /etc/chrony/chrony.conf. 
 - ttySX should be changed to be the correct port.
 - refclock SHM 0 refid GPS poll 3 filter 100 offset 0.088 noselect
 - refclock SOCK /var/run/chrony.ttySX.sock refid PPS poll 3 trust
