@@ -42,4 +42,5 @@ The following is a checklist that should be followed in preparation for field da
 11. `roslaunch ig_collect_scans ig_collect_scans.launch`
 
 *Author: Nick Charron*
+
 *Last Updated: 18 Feb 2019*
