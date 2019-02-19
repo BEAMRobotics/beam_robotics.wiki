@@ -19,7 +19,7 @@ The following is a checklist that should be followed in preparation for field da
 
 * Antenna
 * Tripod
-* Ethernet to OSB adapter
+* Ethernet to USB adapter
 * Portable power source
 * Ethernet cable
 * Both laptop chargers
