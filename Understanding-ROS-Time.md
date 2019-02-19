@@ -30,7 +30,7 @@ you want to use this sim time.
 - This ros parameter is used to set the ros time to either the simulation time
 or the wall time.
 
-## Initializing ros vs initialize ros time inside nodes:
+## "Initializing ROS" vs "initialize ROS time" inside nodes:
 
 There are two options that can be called inside nodes:
   - `ros::init()`
@@ -81,10 +81,6 @@ Summary: if you initialize ros or ros::Time with the sim time to false, your tim
 
 Summary: if you set `/use_sim_time` to true before launching anything, you need to make sure you start the bag with the `--clock` argument before running any node, or else it will start your ros time at zero (if you do not run `ros::Time::init`) or to the clock time (if you do set `ros::Time::init`). If you run another node with the `ros::Time::init()` that node will still be at the current bag time. This shouldn't mess anything up.
 
-## DELETE:
-- If you initialize the ros time before this param is set to true, your ros time
-will be set to the wall time.
-- If you initialize ros time after always be set to the wall time until you restart your ros master (roscore). You want to make sure you start a roscore, then set this param to true (preferably in a launch file) before you initialize ros time inside any nodes (see next section).
 
 *Author: Nick Charron*
 
