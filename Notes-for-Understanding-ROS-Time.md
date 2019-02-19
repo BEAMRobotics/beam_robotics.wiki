@@ -14,7 +14,7 @@ incorrect time
 
 ## rosbag play and "--clock" argument:
 
-- When you run rosbag play "/path/to/bag/bag_name.bag" --clock, it will set the
+- When you run rosbag play `/path/to/bag/bag_name.bag --clock`, it will set the
 sim time to time that your rosbag recorded. This is usually the wall time
 that was recorded during your "rosbag record".
 
@@ -33,53 +33,53 @@ or the wall time.
 ## Initializing ros vs initialize ros time inside nodes:
 
 There are two options that can be called inside nodes:
-  - ros::init()
+  - `ros::init()`
        - initializes ros and ros time, but does not start the clock
        - if you initialize ros without initializing the ros time, your clock will be zero
 or
-  - ros::Time::init()
+  - `ros::Time::init()`
        - starts the clock
 
 ## Possible Initialization Cases:
-1. /use_sim_time false:
+1. `/use_sim_time false`:
 
-      - ros::init() (with or without ros::Time::init())
+      - `ros::init()` (`with or without ros::Time::init()`)
             - This will initialize your clock with the wall time
             - Doesn't matter if the bag was started or not
-      - set /use_sim_time true and rosbag play (with or without --clock)
+      - `set /use_sim_time true and rosbag play` (with or without --clock)
             - ROS time remains at wall time
 
 Summary: if you initialize ros or ros::Time with the sim time to false, your time will always be wall time until you stop ros (all nodes) and then set the sim time to true and re-init ROS
 
-2.  /use_sim_time true:
+2.  `/use_sim_time true`:
 
-      - ros::init()
+      - `ros::init()`
             - Will not start your ros time (ros time will be 0)
             - ros time will not start until you launch a bag file with
               the --clock argument
 
-      - ros::init() -> ros::Time::init()
+      - `ros::init() -> ros::Time::init()`
             - Will start your ros time at wall time
             - Once you run your bag with the --clock argument, the ros time
               will change to the bag time
 
-      - rosbag play --clock + ros::init()
+      - `rosbag play --clock + ros::init()`
             - Will start ros time and set it to the sim (bag) time
             - If you stop the bag, it will stop the ros time, and your node
               will stop EVERYTHING. Won't even keep outputting to the terminal
             - If you stop and rerun the bag it will restart the time to the
               start of the bag time as if you never ran anything before
 
-      - rosbag play --clock + ros::init() + ros::Time::init()
+      - `rosbag play --clock + ros::init() + ros::Time::init()`
             - Same exact thing as 2c
-            - adding the ros::Time::init() did nothing
+            - adding the `ros::Time::init()` did nothing
 
-      - rosbag play -> ros::init()
+      - `rosbag play -> ros::init()`
             - Time will not start (ros time will be 0)
             - You can restart the bag with the --clock arg and it will set the
               ros time to the bag time.
 
-      - rosbag play -> ros::init() -> ros::Time::init()
+      - `rosbag play -> ros::init() -> ros::Time::init()`
             - Time will start at the wall time
             - You can still set the ros time to the bag time by restarting the
               bag with the --clock argument
