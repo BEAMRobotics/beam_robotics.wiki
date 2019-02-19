@@ -6,9 +6,9 @@ Refer to the following notes for general instructions for running VLP16 Velodyne
       - Do not plug into a router or switch, as it will result in network disruptions
       - Plug in directly to computer
       - Manually set your ethernet port to an IP: 
-             - sudo ifconfig eth0 192.168.1.100
+             - `sudo ifconfig eth0 192.168.1.100`
       - Create a route to lidar’s IP: 
-             - sudo route add 192.168.1.201 eth0
+             - `sudo route add 192.168.1.201 eth0`
     
 The above actions must be performed every time the connected computer or network is restarted; as well as in the case that the Velodyne itself is unplugged or restarted. 
 
@@ -19,11 +19,11 @@ The above actions must be performed every time the connected computer or network
 
 ## How to run lidar in ROS and view data: 
 1. Convert calibration file into .yaml format:
-- rosrun velodyne_pointcloud gen_calibration.py /home/nick/Documents/Velodyne/VLP16_High_Res/VeloView-VLP-16-HiRes.xml
+- `rosrun velodyne_pointcloud gen_calibration.py /home/nick/Documents/Velodyne/VLP16_High_Res/VeloView-VLP-16-HiRes.xml`
 - Run:
-    - roslaunch velodyne_pointcloud VLP16_points.launch calibration:=/home/catkin_ws/src/velodyne/velodyne_pointcloud/params/VLP-16-Lite.yaml
+    - `roslaunch velodyne_pointcloud VLP16_points.launch calibration:=/home/catkin_ws/src/velodyne/velodyne_pointcloud/params/VLP-16-Lite.yaml`
 - Run:
-    - rviz with topic: /velodyne_points and fixed frame velodyne
+    - `rviz with topic: /velodyne_points and fixed frame velodyne`
 
 ## Running two Velodynes:
 1. When running two Velodynes, each lidar requires a different IP addresse and port number. The following configuration is feasible combination: 
