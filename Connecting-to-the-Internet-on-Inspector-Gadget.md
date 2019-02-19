@@ -18,3 +18,7 @@ local address (192.168.xxx.xxx). UWaterloo internet is: 129.97.xxx.xxx
       - sudo apt-get install ifmetric
  - to return back to the original settings, you can reset the network manager using:
       - sudo service network-manager restart
+
+*Author: Nick Charron*
+
+*Last Edited: 18 Feb 2019*
