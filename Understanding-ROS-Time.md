@@ -18,7 +18,7 @@ incorrect time
 sim time to time that your rosbag recorded. This is usually the wall time
 that was recorded during your "rosbag record".
 
-- Your timetamps for all your messages recorded in that bag should has this
+- Your timetamps for all your messages recorded in that bag should have this
 sim time.
 
 - When playing back data and using this data for further processing, you want to
