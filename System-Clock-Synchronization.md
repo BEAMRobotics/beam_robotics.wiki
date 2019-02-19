@@ -17,12 +17,12 @@ The following process should be used to synchronize the system clock.
 - refclock SOCK /var/run/chrony.ttySX.sock refid PPS poll 3 trust
 
 4. Terminal commands for syncing (run all as sudo, change ttySX to correct port)
-- killall -9 chronyd gpsd ldattach
-- chronyd -f /etc/chrony/chrony.conf
-- sleep 2
-- gpsd -n /dev/ttySX
-- sleep 2
-- ldattach 18 /dev/ttySX
+- `killall -9 chronyd gpsd ldattach`
+- `chronyd -f /etc/chrony/chrony.conf`
+- `sleep 2`
+- `gpsd -n /dev/ttySX`
+- `sleep 2`
+- `ldattach 18 /dev/ttySX`
 
 5) For debugging, you can run sudo gpsmon in terminal to check that GPRMC NMEA string & PPS are both being registered
 
