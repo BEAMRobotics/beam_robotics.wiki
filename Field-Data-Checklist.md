@@ -36,7 +36,7 @@ The following is a checklist that should be followed in preparation for field da
 5. Scroll to survey position and select auto-survey and hit save to flash, write down auto survey results
 6. Start logging base station data (not yet implemented)
 7. Log on husky computer (ssh robot@inspector-gadget)
-8. Make sure everything else is plugged in (imu, husky, HVLP, VVLP, Ximea, router, GPS, logitech controller)
+8. Make sure everything else is plugged in (imu, husky, HVLP, VVLP, Ximea, router, GPS, bluetooth controller)
 9. `roslaunch ig_collect_scans ig_startup_test.launch`
 10. Check that all required topics are publishing
 11. `roslaunch ig_collect_scans ig_collect_scans.launch`
