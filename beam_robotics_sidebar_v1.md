@@ -1,6 +1,7 @@
 * [Home](https://github.com/BEAMRobotics/beam_robotics/wiki)
 * ECE 651 Deliverables
    * [Project Abstract: Software for Mobile Mapping using Unmanned Ground Vehicles](https://github.com/BEAMRobotics/beam_robotics/wiki/Software-for-Mobile-Mapping-using-Unmanned-Ground-Vehicles-(ECE-651-Project-Abstract))
+   * [Context Diagram](https://github.com/BEAMRobotics/beam_robotics/wiki/Context-Diagram)
    * [Midterm Project Meeting: Summary of Work Completed](https://github.com/BEAMRobotics/beam_robotics/wiki/Mid-term-Project-Meeting:-Summary-of-Work-Completed)
 * [Installation](https://github.com/BEAMRobotics/beam_robotics/wiki/Installation)
 * [Downloads](https://github.com/BEAMRobotics/beam_robotics/wiki/Downloads)
