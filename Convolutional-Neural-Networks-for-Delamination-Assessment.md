@@ -18,7 +18,7 @@ The following steps are all adjustments made to variables in the code.
    - Epochs: how many times to train on dataset. Higher may provide better results at cost of computation time
    - Validation steps: should equal the total number of validation samples (e.g. images) divided by the validation batch size
 
-To run training, excecute `train_delam.py`. The program will report a training update at the end of each epoch.
+To run training, execute `train_delam.py`. The program will report a training update at the end of each epoch.
 
 #### Test and Visualize via `prediction_test.py`
 
@@ -38,6 +38,8 @@ The following steps are all adjustments made to variables in the code.
 4. Set number of steps
    - Steps: should equal to the total number of samples (e.g. images) divided by the batch size
 
+To run, execute `label_gen.py`. The program will output the models final scores on specified statistics (e.g. IoU Loss, cross-entropy loss)
+
 #### Generate Prediction Output via `label_gen.py`
 
 The following steps are all adjustments made to variables in the code.
@@ -45,7 +47,7 @@ The following steps are all adjustments made to variables in the code.
 2. Enter the path to the directory containing the images to be used as inputs
 3. The predictions will be saved in the folder titled `predictions_dir`
 
-To run, excecute `label_gen.py`. 
+To run, execute `label_gen.py`. The program will save the predictions in the folder titled `predictions_dir`.
 
 
 
