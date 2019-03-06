@@ -14,6 +14,8 @@
       * [Connecting to Swift Nav Piksi with Swift Console](https://github.com/BEAMRobotics/beam_robotics/wiki/Connnecting-to-Swift-Nav-Piksi-with-Swift-Console)
       * [Running Velodyne Lidars (VLP16](https://github.com/BEAMRobotics/beam_robotics/wiki/Running-Velodyne-Lidars-(VLP16))
       * [Field Data Checklist](https://github.com/BEAMRobotics/beam_robotics/wiki/Field-Data-Checklist)
+   * Deep Learning
+      * [Convolutional Neural Networks for Delamination Assessment](https://github.com/BEAMRobotics/beam_robotics/wiki/Convolutional-Neural-Networks-for-Delamination-Assessment)
 * Unsorted
    * [Adding Point Clouds](https://github.com/BEAMRobotics/beam_robotics/wiki/Adding-Point-Clouds)
    * [Least Squares on Manifolds](https://github.com/BEAMRobotics/beam_robotics/wiki/Least-Squares-on-Manifolds-(LSOM))
