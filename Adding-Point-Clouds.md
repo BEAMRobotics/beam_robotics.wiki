@@ -28,7 +28,7 @@ make -j8
 ##### 2) PotreeConverter
 ```
 cd ~/prog
-git clone https://github.com/potree/PotreeConverter.git
+git clone https://github.com/BEAMRobotics/PotreeConverter.git
 cd PotreeConverter
 mkdir build
 cd build
