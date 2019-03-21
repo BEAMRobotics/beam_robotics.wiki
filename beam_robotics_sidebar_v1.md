@@ -6,6 +6,10 @@
 * [Installation](https://github.com/BEAMRobotics/beam_robotics/wiki/Installation)
 * [Downloads](https://github.com/BEAMRobotics/beam_robotics/wiki/Downloads)
 * [Instructions](https://github.com/BEAMRobotics/beam_robotics/wiki/Instructions) 
+   * Mapping
+      * [Graph SLAM](https://github.com/BEAMRobotics/beam_robotics/wiki/Graph_SLAM)
+      * [EKF SLAM](https://github.com/BEAMRobotics/beam_robotics/wiki/EKF_SLAM)
+      * [LOAM](https://github.com/BEAMRobotics/beam_robotics/wiki/LOAM)
    * Calibration
       * [Lidar Camera Calibration with Target](https://github.com/BEAMRobotics/beam_robotics/wiki/Lidar-Camera-Calibration-with-Target)
    * Inspector Gadget
