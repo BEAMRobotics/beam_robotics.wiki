@@ -45,6 +45,10 @@ If you are only performing the mapping, using previous localization results, you
 
 ## Running ig_graph_slam
 
+The executable will build in the build directory of your workspace. Example run command:
+
+`./catkin_ws/build/ig_graph_slam/ig_graph_slam_node`
+
 There are two important things to consider before running this program: (1) bag pre-processing, and (2) config file editing.
 
 ### 1. bag pre-processing:
