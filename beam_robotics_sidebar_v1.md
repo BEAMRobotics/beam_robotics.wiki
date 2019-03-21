@@ -1,5 +1,4 @@
-* [Home](https://github.com/nickcharron/CIVE_497_700_Task_7/Picture1.png
-      )
+* [Home](https://github.com/BEAMRobotics/beam_robotics/wiki)
 * ECE 651 Deliverables
    * [Project Abstract: Software for Mobile Mapping using Unmanned Ground Vehicles](https://github.com/BEAMRobotics/beam_robotics/wiki/Software-for-Mobile-Mapping-using-Unmanned-Ground-Vehicles-(ECE-651-Project-Abstract))
    * [Context Diagram](https://github.com/BEAMRobotics/beam_robotics/wiki/Context-Diagram)
