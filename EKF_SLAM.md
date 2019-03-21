@@ -159,3 +159,6 @@ This package contains all the mapping software needed for EKF SLAM.
       repeated for each of the 3 axes/planes. Then the 3 resulting point clouds
       are added together. This refines the surfaces while reducing the overall
       point cloud size significantly.
+
+_Last updated:_ March 21, 2019, 
+_by:_ Nick Charron
