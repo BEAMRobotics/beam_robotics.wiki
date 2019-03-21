@@ -1,23 +1,5 @@
 This package contains all the mapping software needed for EKF SLAM.
 
-# Nodes:
-
-## Main nodes:
-  (1) ig_broadcast_gps_map_transform
-  (2) ig_debug
-  (3) ig_combine_scans
-  (4) ig_build_map (DEPRECIATED - replaced with 5)
-  (5) ig_build_map_ekf (DEPRECIATED - replaced with 6)
-  (6) ig_build_two_stage
-  (7) ig_build_map_Pt2Pl
-  (8) ig_extract_pose
-
-## Filter nodes:
-  (1) ig_cropbox
-  (2) ig_dror
-  (3) ig_refine_map
-  (4) ig_voxel_grid
-
 # Running the mapping package:
 
   - there are two launch files that start everything needed to build a map.
@@ -42,6 +24,22 @@ This package contains all the mapping software needed for EKF SLAM.
   - All the parameters you need to change are most likely in the yaml files in
     the config folder. There are also some parameters in the include launch
     files that you can play around with as needed.
+
+## Main nodes:
+  (1) ig_broadcast_gps_map_transform
+  (2) ig_debug
+  (3) ig_combine_scans
+  (4) ig_build_map (DEPRECIATED - replaced with 5)
+  (5) ig_build_map_ekf (DEPRECIATED - replaced with 6)
+  (6) ig_build_two_stage
+  (7) ig_build_map_Pt2Pl
+  (8) ig_extract_pose
+
+## Filter nodes:
+  (1) ig_cropbox
+  (2) ig_dror
+  (3) ig_refine_map
+  (4) ig_voxel_grid
 
 ## Node details:
 
