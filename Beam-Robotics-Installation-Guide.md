@@ -1,0 +1,30 @@
+Beam Robotics contains installation scripts to automatically install and configure the environment for certain packages. The currently supported automatic installation scripts include:
+   *  Beam Robotics full installation
+   *  Beam Robotics full installation on robot (to work with hardware)
+
+## General Recommendations
+
+1. Clone packages into a folder titled projects (e.g. `~/projects`)
+2. Clone any software required into a software folder (e.g. `~/software`). The automated install scripts used for beam robotics will store necessary software files in this location.
+
+## Instruction for Installations
+
+### Beam Robotics full installation
+1. Clone the Beam Robotics repo somewhere on your machine using: 
+`git clone  --recursive https://github.com/BEAMRobotics/beam_robotics.git`
+*It is recommended to clone this under a projects folder, so the location is: ~/projects/beam_robotics
+2. Navigate to the beam_robotics folder
+E.g. `cd ~/projects/beam_robotics` if following recommended file structure
+3. Run `bash ./scripts/install.bash`
+
+### Beam Robotics full installation on robot (to work with hardware)
+1. Clone the Beam Robotics repo on the robot: 
+`git clone  --recursive https://github.com/BEAMRobotics/beam_robotics.git`
+*It is recommended to clone this under a projects folder, so the location is: ~/projects/beam_robotics
+2. Navigate to the beam_robotics folder
+E.g. `cd ~/projects/beam_robotics` if following recommended file structure
+3. Run `bash ./scripts/install.bash robot`
+The flag robot will tell the install script to install necessary requirements for working on the robot computer
+
+
+
