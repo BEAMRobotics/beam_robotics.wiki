@@ -9,22 +9,22 @@ This semi-automated tool makes use of traditional pixel-wise segmentation techni
 This code organizes images in a certain file structure for easy integration with the Keras ImageDataGenerator. The images are organized based on the following category tree (bold indicates a final save directory):
 - Visible
    - Material
-      - Damage
-      - No Damage
+      - **Damage**
+      - **No Damage**
    - Object
-      - Damage
-      - No Damage
-   - Structure
+      - **Damage**
+      - **No Damage**
+   - **Structure**
 - Infrared
    - Material
-      - Damage
-      - No Damage
+      - **Damage**
+      - **No Damage**
    - Object
-      - Damage
-      - No Damage
-   - Structure
+      - **Damage**
+      - **No Damage**
+   - **Structure**
 
-If the image receives a label of _Damage_ or _No Damage_, this code will enable pixel-wise labeling for:
+If the image receives a label of **Damage** or **No Damage**, this code will enable pixel-wise labeling for:
 
 - Visual Images with at least one of:
    - No damage (0)
