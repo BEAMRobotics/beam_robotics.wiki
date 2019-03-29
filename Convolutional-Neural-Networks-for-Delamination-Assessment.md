@@ -25,7 +25,7 @@ To run training, execute `train_delam.py`. The program will report a training up
 The following steps are all adjustments made to variables in the code.
 1. Enter the path to the model you desire to test and visualize
 2. Enter the paths to the image and image mask
-  a. The image must be the same size as the model’s expected input size. Resizing by zero-padding can be used if required
+   - The image must be the same size as the model’s expected input size. Resizing by zero-padding can be used if required
 
 To run, execute `prediction_test.py`. The program will output the original image, image mask, and prediction label.
 
