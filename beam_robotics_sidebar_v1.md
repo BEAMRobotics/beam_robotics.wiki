@@ -21,6 +21,7 @@
       * [Field Data Checklist](https://github.com/BEAMRobotics/beam_robotics/wiki/Field-Data-Checklist)
    * Deep Learning
       * [Convolutional Neural Networks for Delamination Assessment](https://github.com/BEAMRobotics/beam_robotics/wiki/Convolutional-Neural-Networks-for-Delamination-Assessment)
+      * [Matlab Image Labeler for Automated Defect Detection](https://github.com/BEAMRobotics/beam_robotics/wiki/MATLAB-Image-Labeler-for-Automated-Defect-Detection)
 * Unsorted
    * [Adding Point Clouds](https://github.com/BEAMRobotics/beam_robotics/wiki/Adding-Point-Clouds)
    * [Least Squares on Manifolds](https://github.com/BEAMRobotics/beam_robotics/wiki/Least-Squares-on-Manifolds-(LSOM))
