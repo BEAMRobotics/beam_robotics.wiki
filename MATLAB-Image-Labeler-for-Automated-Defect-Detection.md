@@ -35,9 +35,9 @@ If the image receives a label of **Damage** or **No Damage**, this code will ena
    - No damage (0)
    - Delamination (1)
 
-Note that if the image is labeled as _No Damage_, the code will automatically label all pixels as _No Damage_.
+Note that if the image is labeled as **No Damage**, the code will automatically label all pixels as **No Damage**.
 
-If the image is labeled as _Damage_, the user will follow the following process of pixel-wise labeling for each damage type present in the image:
+If the image is labeled as **Damage**, the user will follow the following process of pixel-wise labeling for each damage type present in the image:
 
 ![](https://github.com/BEAMRobotics/beam_robotics/blob/sh2fong-patch-1/figures/BR_Image_Proc_Fig1.png)
 Figure 1 - Process for expediting the pixel-wise labeling of images
