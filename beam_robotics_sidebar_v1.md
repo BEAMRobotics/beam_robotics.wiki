@@ -4,6 +4,7 @@
    * [Context Diagram](https://github.com/BEAMRobotics/beam_robotics/wiki/Context-Diagram)
    * [Midterm Project Meeting: Summary of Work Completed](https://github.com/BEAMRobotics/beam_robotics/wiki/Mid-term-Project-Meeting:-Summary-of-Work-Completed)
 * [Installation](https://github.com/BEAMRobotics/beam_robotics/wiki/Installation)
+   * [Beam Robotics Installation Guide](https://github.com/BEAMRobotics/beam_robotics/wiki/Beam-Robotics-Installation-Guide)
 * [Downloads](https://github.com/BEAMRobotics/beam_robotics/wiki/Downloads)
 * [Instructions](https://github.com/BEAMRobotics/beam_robotics/wiki/Instructions) 
    * Mapping
