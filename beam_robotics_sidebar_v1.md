@@ -22,7 +22,7 @@
    * Deep Learning
       * [Convolutional Neural Networks for Delamination Assessment](https://github.com/BEAMRobotics/beam_robotics/wiki/Convolutional-Neural-Networks-for-Delamination-Assessment)
       * [Matlab Image Labeler for Automated Defect Detection](https://github.com/BEAMRobotics/beam_robotics/wiki/MATLAB-Image-Labeler-for-Automated-Defect-Detection)
-   * Formatting
+   * [Formatting](https://github.com/BEAMRobotics/beam_robotics/wiki/Formatting)
       * [Clang formatting](https://github.com/BEAMRobotics/beam_robotics/wiki/Clang-Formatting)
       * [Creating New Repositories](https://github.com/BEAMRobotics/beam_robotics/wiki/Creating-New-Repositories)
 * Unsorted
