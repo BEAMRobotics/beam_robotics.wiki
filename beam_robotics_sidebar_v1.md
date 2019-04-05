@@ -19,14 +19,14 @@
    * [Convolutional Neural Networks for Delamination Assessment](https://github.com/BEAMRobotics/beam_robotics/wiki/Convolutional-Neural-Networks-for-Delamination-Assessment)
    * [Matlab Image Labeler for Automated Defect Detection](https://github.com/BEAMRobotics/beam_robotics/wiki/MATLAB-Image-Labeler-for-Automated-Defect-Detection)
 * Formatting
-   * [C++ Formatting](https://github.com/BEAMRobotics/beam_robotics/wiki/CPP Writing Guidelines)
+   * [C++ Formatting](https://github.com/BEAMRobotics/beam_robotics/wiki/CPP-Writing-Guidelines)
    * [Clang formatting](https://github.com/BEAMRobotics/beam_robotics/wiki/Clang-Formatting)
    * [Creating New Repositories](https://github.com/BEAMRobotics/beam_robotics/wiki/Creating-New-Repositories)
 * [PoTree Maps](https://github.com/BEAMRobotics/beam_robotics/wiki/Adding-Point-Clouds)
 * [Supported Hardware](https://github.com/BEAMRobotics/beam_robotics/wiki/Supported-Hardware) 
 * Additional Resources
    * [Understanding ROS Time](https://github.com/BEAMRobotics/beam_robotics/wiki/Understanding-ROS-Time)
-   * [ROS Tutorials](https://github.com/BEAMRobotics/beam_robotics/wiki/ROS_Tutorials)
+   * [ROS Tutorials](https://github.com/BEAMRobotics/beam_robotics/wiki/ROS-Tutorials)
 * ECE 651 Deliverables
    * [Project Abstract: Software for Mobile Mapping using Unmanned Ground Vehicles](https://github.com/BEAMRobotics/beam_robotics/wiki/Software-for-Mobile-Mapping-using-Unmanned-Ground-Vehicles-(ECE-651-Project-Abstract))
    * [Context Diagram](https://github.com/BEAMRobotics/beam_robotics/wiki/Context-Diagram)
