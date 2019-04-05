@@ -1,7 +1,6 @@
 * [Home](https://github.com/BEAMRobotics/beam_robotics/wiki)
 * [On-Boarding](https://github.com/BEAMRobotics/beam_robotics/wiki/On-Boarding)
-* [Installation](https://github.com/BEAMRobotics/beam_robotics/wiki/Installation)
-   * [Beam Robotics Installation Guide](https://github.com/BEAMRobotics/beam_robotics/wiki/Beam-Robotics-Installation-Guide)
+* [Installation Guide](https://github.com/BEAMRobotics/beam_robotics/wiki/Beam-Robotics-Installation-Guide)
 * [Downloads](https://github.com/BEAMRobotics/beam_robotics/wiki/Downloads)
 * [Instructions](https://github.com/BEAMRobotics/beam_robotics/wiki/Instructions) 
    * Mapping
