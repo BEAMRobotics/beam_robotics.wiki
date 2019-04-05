@@ -1,7 +1,7 @@
 Beam Robotics contains installation scripts to automatically install and configure the environment for certain packages. The currently supported automatic installation scripts can be divided into:
    *  Beam Robotics full installation
    *  Beam Robotics full installation on robot (to work with hardware)
-   *  Individual package install scripts
+   *  Component install scripts
 
 ## General Recommendations
 
@@ -27,7 +27,7 @@ Beam Robotics contains installation scripts to automatically install and configu
 3. Run `bash ./scripts/install.bash robot`
    - The flag robot will tell the install script to install necessary requirements for working on the robot computer
 
-### Individual package install scripts
+### Component install scripts
 * Each major component inside beam_robotics should have its own install script. 
 * If you want to install a single component without installing all of beam_robotics, clone that component and run the script using
 `bash scripts/install.sh`
