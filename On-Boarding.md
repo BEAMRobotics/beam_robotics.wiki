@@ -30,13 +30,30 @@ At this point, you should already be aware we use Github for all our code manage
 
 **Organization of Repositories**
    * The core repositories are all contained within the [beam_robotics] (https://github.com/BEAMRobotics/beam_robotics) repo.
-   * Make sure you are familiar with submodules before working with beam_robotics (See tutorial [1](https://github.blog/2016-02-01-working-with-submodules/), [2](https://git-scm.com/book/en/v2/Git-Tools-Submodules))
+   * Make sure you are familiar with submodules before working with beam_robotics (See tut. [1](https://github.blog/2016-02-01-working-with-submodules/), [2](https://git-scm.com/book/en/v2/Git-Tools-Submodules))
    * The beam_robotics repo also contains [this Wiki](https://github.com/BEAMRobotics/beam_robotics/wiki). All instructions should be in this wiki and not in any other repository's wiki.
    * There are instructions for installing beam_robotics and any other beam repository [here](https://github.com/BEAMRobotics/beam_robotics/wiki/Beam-Robotics-Installation-Guide)
 
 **Task Management with Github**
    * We also use Github for task management / project management similar to Basecamp.
-   * The tasks we manage 
+   * The tasks we manage with github are very specific coding tasks. These tasks should be do-able within 1day to 3 weeks. If any one tasks would take longer than 3 weeks, it should be divided into sub-tasks and added to Basecamp.
+   * Each task should be tracked as follows:
+      1. Create a new issue for the repo you are editing 
+         * This issue should start with add or fix to denote whether the task is an enhancement or a bug fix (see left Fig. below)
+         * Each issue should be labelled accordingly and assigned to a project
+         * You also need to manage where each issue/task is in the project. Go to projects and make sure the task is under one of the following 4 categories: To Do, In Progress, Complete, Backlog (See Fig below)
+         * You may need to create a new project, if so please add the 4 categories above and drag and drop your issue from the _Add cards_ section on the right
+      2. Open a new branch for each issue you are working on.
+         * The branch should be named similar to your task and should start with add_ or fix_ (e.g., fix_transform_bug)
+         * You can commit as much as you want to this branch
+      3. Create pull request to merge this branch to the master
+         * Only merge this branch to the master once you have completed the issue and performed testing (see testing section)
+         * All merges to master branches should be done by issuing a pull request
+         * The pull requests need to be reviewed by at least one person, so please assign someone you think is capable of reviewing the pull request
+      4. Merge the branch
+         * The reviewer will review the code, but it is up to the person who made the changes to merge the branch once reviewed
+         * Once the branch has been merged, delete the branch and update the task under projects to be in the _Complete_ column
+
 
 **Other Important Resources**
    * [C++ writing guidelines ](https://github.com/BEAMRobotics/beam_robotics/wiki/CPP-Writing-Guidelines)
