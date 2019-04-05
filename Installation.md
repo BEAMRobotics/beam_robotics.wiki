@@ -1,1 +1,0 @@
-- Comprehensive instructions on how to install packages
