@@ -23,3 +23,19 @@ Welcome on board new Beamer! This page will help you learn everything you need t
 * It is also useful for documenting meetings, documenting task specific conversations (instead of Slack)
 * Ask any of the founders to add you to the Basecamp team. Once it has been installed, your account has been created an account, and you have joined our team, please spend a few minutes going through our projects/teams and getting familiar with everything. 
 * Basecamp can be installed on your phone and/or computer
+
+### Github
+
+At this point, you should already be aware we use Github for all our code management. You should also be a part of our BEAMRobotics Organization (if not, ask one of the founders to add you). This section will briefly go over some important things to know before starting to contribute.
+
+**Organization of Repositories**
+   * The core repositories are all contained within the [beam_robotics] (https://github.com/BEAMRobotics/beam_robotics) repo.
+   * Make sure you are familiar with submodules before working with beam_robotics (See tutorial [1](https://github.blog/2016-02-01-working-with-submodules/), [2](https://git-scm.com/book/en/v2/Git-Tools-Submodules))
+   * The beam_robotics repo also contains [this Wiki](https://github.com/BEAMRobotics/beam_robotics/wiki). All instructions should be in this wiki and not in any other repository's wiki.
+   * There are instructions for installing beam_robotics and any other beam repository [here](https://github.com/BEAMRobotics/beam_robotics/wiki/Beam-Robotics-Installation-Guide)
+
+**Task Management with Github**
+
+**Other Important Resources**
+   * [C++ writing guidelines ](https://github.com/BEAMRobotics/beam_robotics/wiki/CPP Writing Guidelines)
+   * [Code formatting](https://github.com/BEAMRobotics/beam_robotics/wiki/Clang-Formatting)
