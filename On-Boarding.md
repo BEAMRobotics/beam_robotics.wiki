@@ -57,10 +57,10 @@ At this point, you should already be aware we use Github for all our code manage
    * The tasks we manage with github are very specific coding tasks. These tasks should be do-able within 1day to 3 weeks. If any one tasks would take longer than 3 weeks, it should be divided into sub-tasks and added to Basecamp.
    * Each task should be tracked as follows:
       1. Create a new issue for the repo you are editing 
-         * This issue should start with add or fix to denote whether the task is an enhancement or a bug fix (see left Fig. below)
+         * This issue should start with add or fix to denote whether the task is an enhancement or a bug fix (see top Fig. below)
          * Each issue should be labelled accordingly and assigned to a project
-         * You also need to manage where each issue/task is in the project. Go to projects and make sure the task is under one of the following 4 categories: To Do, In Progress, Complete, Backlog (See Fig below)
-         * You may need to create a new project, if so please add the 4 categories above and drag and drop your issue from the _Add cards_ section on the right
+         * You also need to manage where each issue/task is in the project. Go to projects and make sure the task is under one of the following 4 categories: To Do, In Progress, Complete, Backlog (See middle Fig. below)
+         * You may need to create a new project, if so please add the 4 categories above and drag and drop your issue from the _Add cards_ section on the right (see lower Fig. below)
       2. Open a new branch for each issue you are working on.
          * The branch should be named similar to your task and should start with add_ or fix_ (e.g., fix_transform_bug)
          * You can commit as much as you want to this branch
@@ -72,9 +72,11 @@ At this point, you should already be aware we use Github for all our code manage
          * The reviewer will review the code, but it is up to the person who made the changes to merge the branch once reviewed
          * Once the branch has been merged, delete the branch and update the task under projects to be in the _Complete_ column
 
-![Tasks](https://github.com/BEAMRobotics/beam_robotics/blob/master/Tasks.png)
-![Tags and Projects](https://github.com/BEAMRobotics/beam_robotics/blob/master/Task_Tags.png)
-![Project](https://github.com/BEAMRobotics/beam_robotics/blob/master/Project.png)
+<img src="https://github.com/BEAMRobotics/beam_robotics/blob/master/figures/Tasks.png" alt="Tasks" width="600"/>
+
+<img src="https://github.com/BEAMRobotics/beam_robotics/blob/master/figures/Task_Tags.png" alt="Task Tags and Project" width="600" border="5px"/>
+
+<img src="https://github.com/BEAMRobotics/beam_robotics/blob/master/figures/Project.png" alt="Project" width="600"/>
 
 **Testing** 
    * Testing is a crucial component of software development
