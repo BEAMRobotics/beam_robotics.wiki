@@ -24,8 +24,9 @@
    * [Creating New Repositories](https://github.com/BEAMRobotics/beam_robotics/wiki/Creating-New-Repositories)
 * [PoTree Maps](https://github.com/BEAMRobotics/beam_robotics/wiki/Adding-Point-Clouds)
 * [Supported Hardware](https://github.com/BEAMRobotics/beam_robotics/wiki/Supported-Hardware) 
-* [Additional Resources](https://github.com/BEAMRobotics/beam_robotics/wiki/Additional-Resources)
+* Additional Resources
    * [Understanding ROS Time](https://github.com/BEAMRobotics/beam_robotics/wiki/Understanding-ROS-Time)
+   * [ROS Tutorials](https://github.com/BEAMRobotics/beam_robotics/wiki/ROS_Tutorials)
 * ECE 651 Deliverables
    * [Project Abstract: Software for Mobile Mapping using Unmanned Ground Vehicles](https://github.com/BEAMRobotics/beam_robotics/wiki/Software-for-Mobile-Mapping-using-Unmanned-Ground-Vehicles-(ECE-651-Project-Abstract))
    * [Context Diagram](https://github.com/BEAMRobotics/beam_robotics/wiki/Context-Diagram)
