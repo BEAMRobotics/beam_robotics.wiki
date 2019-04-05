@@ -37,5 +37,6 @@ At this point, you should already be aware we use Github for all our code manage
 **Task Management with Github**
 
 **Other Important Resources**
-   * [C++ writing guidelines ](https://github.com/BEAMRobotics/beam_robotics/wiki/CPP Writing Guidelines)
+   * [C++ writing guidelines ](https://github.com/BEAMRobotics/beam_robotics/wiki/CPP-Writing-Guidelines)
    * [Code formatting](https://github.com/BEAMRobotics/beam_robotics/wiki/Clang-Formatting)
+   * If you need to learn ROS, see [ROS Tutorials](https://github.com/BEAMRobotics/beam_robotics/wiki/ROS-Tutorials)
