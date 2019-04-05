@@ -35,8 +35,12 @@ At this point, you should already be aware we use Github for all our code manage
    * There are instructions for installing beam_robotics and any other beam repository [here](https://github.com/BEAMRobotics/beam_robotics/wiki/Beam-Robotics-Installation-Guide)
 
 **Task Management with Github**
+   * We also use Github for task management / project management similar to Basecamp.
+   * The tasks we manage 
 
 **Other Important Resources**
    * [C++ writing guidelines ](https://github.com/BEAMRobotics/beam_robotics/wiki/CPP-Writing-Guidelines)
    * [Code formatting](https://github.com/BEAMRobotics/beam_robotics/wiki/Clang-Formatting)
    * If you need to learn ROS, see [ROS Tutorials](https://github.com/BEAMRobotics/beam_robotics/wiki/ROS-Tutorials)
+
+### Server (NAS) Access
