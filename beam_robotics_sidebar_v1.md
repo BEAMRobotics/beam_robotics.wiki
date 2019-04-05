@@ -9,11 +9,12 @@
       * [LOAM](https://github.com/BEAMRobotics/beam_robotics/wiki/LOAM)
    * Calibration
       * [Lidar Camera Calibration with Target](https://github.com/BEAMRobotics/beam_robotics/wiki/Lidar-Camera-Calibration-with-Target)
-   * Inspector Gadget
-      * [System Clock Synchronization](https://github.com/BEAMRobotics/beam_robotics/wiki/System-Clock-Synchronization)
-      * [Connecting to the Internet](https://github.com/BEAMRobotics/beam_robotics/wiki/Connecting-to-the-Internet-on-Inspector-Gadget)
+      * [Least Squares on Manifolds](https://github.com/BEAMRobotics/beam_robotics/wiki/Least-Squares-on-Manifolds-(LSOM))
+   * Hardware Instructions
+      * [IG System Clock Synchronization](https://github.com/BEAMRobotics/beam_robotics/wiki/System-Clock-Synchronization)
+      * [IG Connecting to the Internet](https://github.com/BEAMRobotics/beam_robotics/wiki/Connecting-to-the-Internet-on-Inspector-Gadget)
       * [Connecting to Swift Nav Piksi with Swift Console](https://github.com/BEAMRobotics/beam_robotics/wiki/Connnecting-to-Swift-Nav-Piksi-with-Swift-Console)
-      * [Running Velodyne Lidars (VLP16](https://github.com/BEAMRobotics/beam_robotics/wiki/Running-Velodyne-Lidars-(VLP16))
+      * [Running Velodyne Lidars (VLP16)](https://github.com/BEAMRobotics/beam_robotics/wiki/Running-Velodyne-Lidars-(VLP16))
       * [Field Data Checklist](https://github.com/BEAMRobotics/beam_robotics/wiki/Field-Data-Checklist)
    * Deep Learning
       * [Convolutional Neural Networks for Delamination Assessment](https://github.com/BEAMRobotics/beam_robotics/wiki/Convolutional-Neural-Networks-for-Delamination-Assessment)
@@ -21,9 +22,7 @@
    * [Formatting](https://github.com/BEAMRobotics/beam_robotics/wiki/Formatting)
       * [Clang formatting](https://github.com/BEAMRobotics/beam_robotics/wiki/Clang-Formatting)
       * [Creating New Repositories](https://github.com/BEAMRobotics/beam_robotics/wiki/Creating-New-Repositories)
-* Unsorted
-   * [Adding Point Clouds](https://github.com/BEAMRobotics/beam_robotics/wiki/Adding-Point-Clouds)
-   * [Least Squares on Manifolds](https://github.com/BEAMRobotics/beam_robotics/wiki/Least-Squares-on-Manifolds-(LSOM))
+* [PoTree Maps](https://github.com/BEAMRobotics/beam_robotics/wiki/Adding-Point-Clouds)
 * [Supported Hardware](https://github.com/BEAMRobotics/beam_robotics/wiki/Supported-Hardware) 
 * [Additional Resources](https://github.com/BEAMRobotics/beam_robotics/wiki/Additional-Resources)
    * [Understanding ROS Time](https://github.com/BEAMRobotics/beam_robotics/wiki/Understanding-ROS-Time)
