@@ -24,6 +24,18 @@ Welcome on board new Beamer! This page will help you learn everything you need t
 * Ask any of the founders to add you to the Basecamp team. Once it has been installed, your account has been created an account, and you have joined our team, please spend a few minutes going through our projects/teams and getting familiar with everything. 
 * Basecamp can be installed on your phone and/or computer
 
+### Server (NAS) Access
+
+All of our data is stored on the SDIC's Network Attached Storage. There is a Universal folder which is where we keep all shared data. Everyone should have access to this folder. If you are temporary staff, please ask Nick Charron for access to this folder. You will get a Guest username and password. 
+
+To use the NAS, make sure you are on the school network. If you are on campus and connected to Eduroam, SDIC_Robots or hardwired, you should be good. If you are off campus, you will need to connect to the network through VPN. See [UW's instructions](https://uwaterloo.ca/information-systems-technology/services/virtual-private-network-vpn) for connecting through VPN.
+  
+Once you are on the network, you can connect to the server using one of the following addresses (along with your username and password):
+   * Windows: \\sdiclab.uwaterloo.ca\Universal
+   * Ubuntu: smb://sdiclab.uwaterloo.ca/universal
+
+If asked for the Domain, use CIVIL
+
 ### Github
 
 At this point, you should already be aware we use Github for all our code management. You should also be a part of our BEAMRobotics Organization (if not, ask one of the founders to add you). This section will briefly go over some important things to know before starting to contribute.
@@ -67,5 +79,3 @@ At this point, you should already be aware we use Github for all our code manage
    * [C++ writing guidelines ](https://github.com/BEAMRobotics/beam_robotics/wiki/CPP-Writing-Guidelines)
    * [Code formatting](https://github.com/BEAMRobotics/beam_robotics/wiki/Clang-Formatting)
    * If you need to learn ROS, see [ROS Tutorials](https://github.com/BEAMRobotics/beam_robotics/wiki/ROS-Tutorials)
-
-### Server (NAS) Access
