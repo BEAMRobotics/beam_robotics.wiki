@@ -2,26 +2,26 @@
 * [On-Boarding](https://github.com/BEAMRobotics/beam_robotics/wiki/On-Boarding)
 * [Installation Guide](https://github.com/BEAMRobotics/beam_robotics/wiki/Beam-Robotics-Installation-Guide)
 * [Downloads](https://github.com/BEAMRobotics/beam_robotics/wiki/Downloads)
-* [Instructions](https://github.com/BEAMRobotics/beam_robotics/wiki/Instructions) 
-   * Mapping
-      * [Graph SLAM](https://github.com/BEAMRobotics/beam_robotics/wiki/Graph_SLAM)
-      * [EKF SLAM](https://github.com/BEAMRobotics/beam_robotics/wiki/EKF_SLAM)
-      * [LOAM](https://github.com/BEAMRobotics/beam_robotics/wiki/LOAM)
-   * Calibration
-      * [Lidar Camera Calibration with Target](https://github.com/BEAMRobotics/beam_robotics/wiki/Lidar-Camera-Calibration-with-Target)
-      * [Least Squares on Manifolds](https://github.com/BEAMRobotics/beam_robotics/wiki/Least-Squares-on-Manifolds-(LSOM))
-   * Hardware Instructions
-      * [IG System Clock Synchronization](https://github.com/BEAMRobotics/beam_robotics/wiki/System-Clock-Synchronization)
-      * [IG Connecting to the Internet](https://github.com/BEAMRobotics/beam_robotics/wiki/Connecting-to-the-Internet-on-Inspector-Gadget)
-      * [Connecting to Swift Nav Piksi with Swift Console](https://github.com/BEAMRobotics/beam_robotics/wiki/Connnecting-to-Swift-Nav-Piksi-with-Swift-Console)
-      * [Running Velodyne Lidars (VLP16)](https://github.com/BEAMRobotics/beam_robotics/wiki/Running-Velodyne-Lidars-(VLP16))
-      * [Field Data Checklist](https://github.com/BEAMRobotics/beam_robotics/wiki/Field-Data-Checklist)
-   * Deep Learning
-      * [Convolutional Neural Networks for Delamination Assessment](https://github.com/BEAMRobotics/beam_robotics/wiki/Convolutional-Neural-Networks-for-Delamination-Assessment)
-      * [Matlab Image Labeler for Automated Defect Detection](https://github.com/BEAMRobotics/beam_robotics/wiki/MATLAB-Image-Labeler-for-Automated-Defect-Detection)
-   * [Formatting](https://github.com/BEAMRobotics/beam_robotics/wiki/Formatting)
-      * [Clang formatting](https://github.com/BEAMRobotics/beam_robotics/wiki/Clang-Formatting)
-      * [Creating New Repositories](https://github.com/BEAMRobotics/beam_robotics/wiki/Creating-New-Repositories)
+* Mapping
+   * [Graph SLAM](https://github.com/BEAMRobotics/beam_robotics/wiki/Graph_SLAM)
+   * [EKF SLAM](https://github.com/BEAMRobotics/beam_robotics/wiki/EKF_SLAM)
+   * [LOAM](https://github.com/BEAMRobotics/beam_robotics/wiki/LOAM)
+* Calibration
+   * [Lidar Camera Calibration with Target](https://github.com/BEAMRobotics/beam_robotics/wiki/Lidar-Camera-Calibration-with-Target)
+   * [Least Squares on Manifolds](https://github.com/BEAMRobotics/beam_robotics/wiki/Least-Squares-on-Manifolds-(LSOM))
+* Hardware Instructions
+   * [IG System Clock Synchronization](https://github.com/BEAMRobotics/beam_robotics/wiki/System-Clock-Synchronization)
+   * [IG Connecting to the Internet](https://github.com/BEAMRobotics/beam_robotics/wiki/Connecting-to-the-Internet-on-Inspector-Gadget)
+   * [Connecting to Swift Nav Piksi with Swift Console](https://github.com/BEAMRobotics/beam_robotics/wiki/Connnecting-to-Swift-Nav-Piksi-with-Swift-Console)
+   * [Running Velodyne Lidars (VLP16)](https://github.com/BEAMRobotics/beam_robotics/wiki/Running-Velodyne-Lidars-(VLP16))
+   * [Field Data Checklist](https://github.com/BEAMRobotics/beam_robotics/wiki/Field-Data-Checklist)
+* Deep Learning
+   * [Convolutional Neural Networks for Delamination Assessment](https://github.com/BEAMRobotics/beam_robotics/wiki/Convolutional-Neural-Networks-for-Delamination-Assessment)
+   * [Matlab Image Labeler for Automated Defect Detection](https://github.com/BEAMRobotics/beam_robotics/wiki/MATLAB-Image-Labeler-for-Automated-Defect-Detection)
+* Formatting
+   * [C++ Formatting](https://github.com/BEAMRobotics/beam_robotics/wiki/C++_Formatting)
+   * [Clang formatting](https://github.com/BEAMRobotics/beam_robotics/wiki/Clang-Formatting)
+   * [Creating New Repositories](https://github.com/BEAMRobotics/beam_robotics/wiki/Creating-New-Repositories)
 * [PoTree Maps](https://github.com/BEAMRobotics/beam_robotics/wiki/Adding-Point-Clouds)
 * [Supported Hardware](https://github.com/BEAMRobotics/beam_robotics/wiki/Supported-Hardware) 
 * [Additional Resources](https://github.com/BEAMRobotics/beam_robotics/wiki/Additional-Resources)
