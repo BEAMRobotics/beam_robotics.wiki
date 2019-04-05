@@ -31,10 +31,16 @@ All of our data is stored on the SDIC's Network Attached Storage. There is a Uni
 To use the NAS, make sure you are on the school network. If you are on campus and connected to Eduroam, SDIC_Robots or hardwired, you should be good. If you are off campus, you will need to connect to the network through VPN. See [UW's instructions](https://uwaterloo.ca/information-systems-technology/services/virtual-private-network-vpn) for connecting through VPN.
   
 Once you are on the network, you can connect to the server using one of the following addresses (along with your username and password):
-   * Windows: \\sdiclab.uwaterloo.ca\Universal
+   * Windows: \\\sdiclab.uwaterloo.ca\Universal
    * Ubuntu: smb://sdiclab.uwaterloo.ca/universal
 
 If asked for the Domain, use CIVIL
+
+Please be careful to follow the same storage structure and file naming convention that is used. Spend some time looking around to get familiar with where/how everything is stored. You will find the following things stored on the NAS (among others):
+   * ROS bags
+   * Maps
+   * Videos
+   * Photos
 
 ### Github
 
