@@ -72,6 +72,10 @@ At this point, you should already be aware we use Github for all our code manage
          * The reviewer will review the code, but it is up to the person who made the changes to merge the branch once reviewed
          * Once the branch has been merged, delete the branch and update the task under projects to be in the _Complete_ column
 
+![Tasks](https://github.com/BEAMRobotics/beam_robotics/blob/master/Tasks.png)
+![Tags and Projects](https://github.com/BEAMRobotics/beam_robotics/blob/master/Task_Tags.png)
+![Project](https://github.com/BEAMRobotics/beam_robotics/blob/master/Project.png)
+
 **Testing** 
    * Testing is a crucial component of software development
    * Testing should be performed as much as possible **while** writing your code
