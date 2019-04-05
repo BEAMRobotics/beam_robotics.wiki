@@ -2,7 +2,7 @@
 
 We use Clang formatting to ensure consistent C++ formatting before pushing to Github. There are two ways to run clang formatting described here.
 
-### Setting up a pre-commit hook: 
+## Setting up a pre-commit hook: 
 The pre-commit hook will ensure that clang-format runs whenever you commit - if formatting changes are required it will give you the option to apply them as a patch.
 
 ### Instructions for testing auto format:
@@ -17,7 +17,7 @@ The pre-commit hook will ensure that clang-format runs whenever you commit - if 
 * You should receive a message in the terminal which shows you the proposed changes from clang-format and gives you the option to patch them into the commit
 * Push back to master to verify
 
-### Auto formatting with Atom
+## Auto formatting with Atom
 The clang format git hook only formats new changes to the code. If you want to format all your existing code, you can do this in Atom (and probably many other editors). Here are some instructions for doing this in Atom. 
 * Open Atom
 * Go to  `edit -> preference -> install`
