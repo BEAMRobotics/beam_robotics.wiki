@@ -3,7 +3,7 @@
 Generally, we try to stick to the google C++ guide which can be found here:
    * https://google.github.io/styleguide/cppguide.html
 
-Some Beamer Specific things:
+### Some Beamer Specific things:
 
    * All C++ variables are named with lower case, and underscores between words (e.g., variable_name)
    * For **private** member variables, add an extra underscore at the end of the variable (e.g., private_variable_name_)
