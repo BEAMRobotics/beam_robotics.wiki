@@ -54,6 +54,14 @@ At this point, you should already be aware we use Github for all our code manage
          * The reviewer will review the code, but it is up to the person who made the changes to merge the branch once reviewed
          * Once the branch has been merged, delete the branch and update the task under projects to be in the _Complete_ column
 
+**Testing** 
+   * Testing is a crucial component of software development
+   * Testing should be performed as much as possible **while** writing your code
+   * We understand that some code is hard to test (e.g., integration tests and system tests), so not all things need to be tested, but please consult one of the founders if you cannot think of an appropriate test for your work
+   * We use Catch2 for all of our testing, for more info see [here](https://github.com/catchorg/Catch2/blob/master/README.md)
+   * See libbeam for testing examples ([using with CMake](https://github.com/BEAMRobotics/libbeam/blob/master/beam_calibration/CMakeLists.txt), Example Test [1](https://github.com/BEAMRobotics/libbeam/blob/master/beam_calibration/tests/pinhole_test.cpp), [2](https://github.com/BEAMRobotics/libbeam/blob/master/beam_defects/tests/get_delam_test.cpp))
+
+   **Note** All code in libbeam needs to have tests
 
 **Other Important Resources**
    * [C++ writing guidelines ](https://github.com/BEAMRobotics/beam_robotics/wiki/CPP-Writing-Guidelines)
