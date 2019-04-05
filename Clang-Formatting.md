@@ -1,5 +1,7 @@
 # Auto-format
 
+We use Clang formatting to ensure consistent C++ formatting before pushing to Github. There are two ways to run clang formatting described here.
+
 ### Setting up a pre-commit hook: 
 The pre-commit hook will ensure that clang-format runs whenever you commit - if formatting changes are required it will give you the option to apply them as a patch.
 
