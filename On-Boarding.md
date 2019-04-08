@@ -36,6 +36,10 @@ Once you are on the network, you can connect to the server using one of the foll
 
 If asked for the Domain, use CIVIL
 
+All temporary staff, please use the following credentials:
+   * username: sdiccoop
+   * password: SD!Cl@b2019
+
 Please be careful to follow the same storage structure and file naming convention that is used. Spend some time looking around to get familiar with where/how everything is stored. You will find the following things stored on the NAS (among others):
    * ROS bags
    * Maps
