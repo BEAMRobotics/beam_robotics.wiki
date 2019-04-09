@@ -12,6 +12,11 @@ Welcome on board new Beamer! This page will help you learn everything you need t
 * Once you have installed it, created an account and joined the SDIC team
 * Basecamp can be installed on your phone and/or computer. We suggest installing it on all your devices.
 
+### Google Calendar
+* We have our own Beam Robotics Google calendar where we add all events/meetings
+* Please request access from one of the founders on your first day to view all Beam events
+* If you schedule any meetings, please add them to this calendar and add a location
+
 ### Basecamp
 * We use Basecamp for high level project management
 * Here is an [introduction video](https://youtu.be/su5xAZHF114) to Basecamp
