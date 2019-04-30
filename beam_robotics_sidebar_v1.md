@@ -6,7 +6,7 @@
    * beam\_calibration
    * beam\_colorize
    * beam\_containers
-   * beam\_defects
+   * [beam\_defects](https://github.com/BEAMRobotics/beam_robotics/wiki/beam_defects)
    * beam\_utils
 * Mapping
    * [Graph SLAM](https://github.com/BEAMRobotics/beam_robotics/wiki/Graph_SLAM)
