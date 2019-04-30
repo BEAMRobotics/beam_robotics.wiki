@@ -9,7 +9,7 @@ This module contains code to extract and interact with defects labelled in a Poi
 
 #### Crack (subclass)
 Attributes:
-    - crack_size_
+    - crack_size_ <\br>
     - defect_cloud_
 Methods:
     + GetType()
