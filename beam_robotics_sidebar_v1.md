@@ -3,11 +3,11 @@
 * [Installation Guide](https://github.com/BEAMRobotics/beam_robotics/wiki/Beam-Robotics-Installation-Guide)
 * [Downloads](https://github.com/BEAMRobotics/beam_robotics/wiki/Downloads)
 * Libbeam
- * beam\_calibration
- * beam\_colorize
- * beam\_containers
- * beam\_defects
- * beam\_utils
+   * beam\_calibration
+   * beam\_colorize
+   * beam\_containers
+   * beam\_defects
+   * beam\_utils
 * Mapping
    * [Graph SLAM](https://github.com/BEAMRobotics/beam_robotics/wiki/Graph_SLAM)
    * [EKF SLAM](https://github.com/BEAMRobotics/beam_robotics/wiki/EKF_SLAM)
