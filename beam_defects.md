@@ -8,6 +8,13 @@ This module contains code to extract and interact with defects labelled in a Poi
 `Defect` is a pure virtual class.
 
 #### Crack (subclass)
+Attributes:
+    - crack_size_
+    - defect_cloud_
+Methods:
+    + GetType()
+    + GetSize()
+    + GetOSIMSeverity()
 
 #### Spall (subclass)
 
