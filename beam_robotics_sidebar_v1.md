@@ -2,7 +2,7 @@
 * [On-Boarding](https://github.com/BEAMRobotics/beam_robotics/wiki/On-Boarding)
 * [Installation Guide](https://github.com/BEAMRobotics/beam_robotics/wiki/Beam-Robotics-Installation-Guide)
 * [Downloads](https://github.com/BEAMRobotics/beam_robotics/wiki/Downloads)
-*Libbeam
+* Libbeam
  * beam\_calibration
  * beam\_colorize
  * beam\_containers
