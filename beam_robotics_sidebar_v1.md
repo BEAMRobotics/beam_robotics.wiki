@@ -3,7 +3,7 @@
 * [Installation Guide](https://github.com/BEAMRobotics/beam_robotics/wiki/Beam-Robotics-Installation-Guide)
 * [Downloads](https://github.com/BEAMRobotics/beam_robotics/wiki/Downloads)
 * Libbeam
-   * beam\_calibration
+   * [beam\_calibration](https://github.com/BEAMRobotics/beam_robotics/wiki/beam_calibration)
    * beam\_colorize
    * beam\_containers
    * [beam\_defects](https://github.com/BEAMRobotics/beam_robotics/wiki/beam_defects)
