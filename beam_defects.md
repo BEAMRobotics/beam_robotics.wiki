@@ -4,16 +4,16 @@ This module contains code to extract and interact with defects labelled in a Poi
 
 ## Classes
 
-### Defect.h
+### Defect.h (superclass)
 Defect.h is a pure virtual class.
 
-#### Crack.h
+#### Crack.h (subclass)
 
-#### Spall.h
+#### Spall.h (subclass)
 
-#### Delam.h
+#### Delam.h (subclass)
 
-#### Corrosion.h
+#### Corrosion.h (subclass)
 
 ## Function Includes
 
