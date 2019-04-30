@@ -5,7 +5,7 @@ This module contains code to extract and interact with defects labelled in a Poi
 ## Classes
 
 ### Defect (superclass)
-Defect.h is a pure virtual class.
+`Defect` is a pure virtual class.
 
 #### Crack (subclass)
 
