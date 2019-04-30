@@ -7,7 +7,7 @@
    * [beam\_colorize](https://github.com/BEAMRobotics/beam_robotics/wiki/beam_colorize)
    * [beam\_containers](https://github.com/BEAMRobotics/beam_robotics/wiki/beam_containers)
    * [beam\_defects](https://github.com/BEAMRobotics/beam_robotics/wiki/beam_defects)
-   * beam\_utils
+   * [beam\_utils](https://github.com/BEAMRobotics/beam_robotics/wiki/beam_utils)
 * Mapping
    * [Graph SLAM](https://github.com/BEAMRobotics/beam_robotics/wiki/Graph_SLAM)
    * [EKF SLAM](https://github.com/BEAMRobotics/beam_robotics/wiki/EKF_SLAM)
