@@ -18,21 +18,7 @@ Defect.h is a pure virtual class.
 ## Function Includes
 
 ### defect_functions.h
+`defect_functions.h` contains functions to gather information (e.g. area, OSIM severity) about a point cloud member variable within a defect object.
 
 ### extract_functions.h
-
-IsolateCrackPoints
-
-IsolateSpallPoints
-
-IsolateCorrosionPoints
-
-GetCracks
-
-GetSpalls
-
-GetDelams
-
-GetCorrosion
-
-GetExtractedClouds
+`extract_functions.h` contains functions to extract `Defect` objects from a labelled point cloud (beam container).
