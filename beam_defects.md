@@ -1,19 +1,23 @@
 # beam_defects
 
-This module contains code to extract and interact with defects labelled in a Point Cloud.
+This module contains classes and functions to extract and interact with defects labelled in a Point Cloud.
 
 ## Classes
 
 ### Defect (superclass)
-`Defect` is a pure virtual class.
+`Defect` is a pure virtual class that acts as a superclass to Crack, Spall, Delam, and Corrosion. Each sublcass will contain a PointXYZ point cloud that represents a single defect instance. The subclasses will implement the superclasse's methods, such as GetSize(), to suit the specific subclass (e.g. GetSize() returns area for Delam but length for Crack). 
 
 #### Crack (subclass)
+The methods in the crack class are used to perform actions such as calculating the crack size (length). The crack OSIM severity is currently under development. 
 
 #### Spall (subclass)
+The methods in the spall class are used to perform actions such as calculating the spall size (area). The spall OSIM severity can also be calculated automatically. The severity categories are based on the [OSIM Manual](https://www.ogra.org/files/OSIM%20April%202008.pdf).
 
 #### Delam (subclass)
+The methods in the delam class are used to perform actions such as calculating the delam size (area). The delam OSIM severity can also be calculated automatically. The severity categories are based on the [OSIM Manual](https://www.ogra.org/files/OSIM%20April%202008.pdf).
 
 #### Corrosion (subclass)
+The methods in the delam class are used to perform actions such as calculating the corrosion size (area). The corrosion OSIM severity is currently under development.
 
 ## Function Includes
 
@@ -22,3 +26,5 @@ This module contains code to extract and interact with defects labelled in a Poi
 
 ### extract_functions.h
 `extract_functions.h` contains functions to extract `Defect` objects from a labelled point cloud (beam container).
+
+## Example Use
