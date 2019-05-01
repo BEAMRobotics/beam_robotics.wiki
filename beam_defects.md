@@ -29,16 +29,16 @@ The methods in the delam class are used to perform actions such as calculating t
 
 ## Example Use
 ```cpp
-\#include "beam_defects/Crack.h
-\#include "beam_defects/extract_functions.h"
+include "beam_defects/Crack.h
+include "beam_defects/extract_functions.h"
 
-#include <beam_containers/PointBridge.h>
+include <beam_containers/PointBridge.h>
 
-#include <pcl/io/pcd_io.h>
+include <pcl/io/pcd_io.h>
 
-#include <iostream>
-#include <string>
-#include <vector>
+include <iostream>
+include <string>
+include <vector>
 
 int main() {
   // Read in the cloud data
