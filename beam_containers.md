@@ -3,5 +3,10 @@ This module contains containers to store data for efficient use with other Beam 
 
 ## Currently Supported Containers
 ### Bridge Inspection Containers
-`PointBridge.h` and `ImageBridge.h`
+Bridge inspection containers contain information to facilitate visual inspection of reinforced concrete defects.  These defects include: cracks, spalls, delaminations, and corrosion stains.
+
+`PointBridge.h`
+This container is similar to a typical PointXYZRGB point type. The key additions are the fields for crack, spall, delamination, and corrosion for each point. Each of these fields stores a `float` that should be between 0.0 and 1.0. This value represents the likelihood that this point represents a defect of its corresponding type. 
+
+`ImageBridge.h`
 
