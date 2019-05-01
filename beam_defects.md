@@ -29,8 +29,8 @@ The methods in the delam class are used to perform actions such as calculating t
 
 ## Example Use
 ```cpp
-#include "beam_defects/Crack.h
-#include "beam_defects/extract_functions.h"
+/#include "beam_defects/Crack.h
+/#include "beam_defects/extract_functions.h"
 
 #include <beam_containers/PointBridge.h>
 
