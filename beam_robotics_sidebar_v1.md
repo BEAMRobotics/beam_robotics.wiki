@@ -33,6 +33,7 @@
 * Additional Resources
    * [Understanding ROS Time](https://github.com/BEAMRobotics/beam_robotics/wiki/Understanding-ROS-Time)
    * [ROS Tutorials](https://github.com/BEAMRobotics/beam_robotics/wiki/ROS-Tutorials)
+   * [PCL Tutorials](http://pointclouds.org/documentation/tutorials/)
 * ECE 651 Deliverables
    * [Project Abstract: Software for Mobile Mapping using Unmanned Ground Vehicles](https://github.com/BEAMRobotics/beam_robotics/wiki/Software-for-Mobile-Mapping-using-Unmanned-Ground-Vehicles-(ECE-651-Project-Abstract))
    * [Context Diagram](https://github.com/BEAMRobotics/beam_robotics/wiki/Context-Diagram)
