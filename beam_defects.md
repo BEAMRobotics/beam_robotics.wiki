@@ -54,5 +54,6 @@ int main() {
   for (auto& defect : delam_vector_) {
     std::cout << "Delam size is: " << defect.GetSize() << "m^2" << std::endl;
   }
+  return 0;
 }
 ```
