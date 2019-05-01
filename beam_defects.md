@@ -38,7 +38,6 @@ The methods in the delam class are used to perform actions such as calculating t
 
 #include <vector>
 ```
-
 ```cpp
 int main() {
   // Read in the cloud data
@@ -48,7 +47,8 @@ int main() {
 
   // Extract a vector of Delam objects
   float threshold = 0.9;
-  std::vector<beam_defects::Delam> delam_vector_ = beam_defects::GetDelams(cloud, threshold);
+  std::vector<beam_defects::Delam> delam_vector_ = 
+      beam_defects::GetDelams(cloud, threshold);
 
   // Loop through Delam objects and output their area
   for (auto& defect : delam_vector_) {
