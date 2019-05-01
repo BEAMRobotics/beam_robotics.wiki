@@ -20,7 +20,6 @@ The methods in the delam class are used to perform actions such as calculating t
 The methods in the delam class are used to perform actions such as calculating the corrosion size (area). The corrosion OSIM severity is currently under development.
 
 ## Function Includes
-
 ### defect_functions.h
 `defect_functions.h` contains functions to gather information (e.g. area, OSIM severity) about a point cloud member variable within a defect object.
 
@@ -28,6 +27,7 @@ The methods in the delam class are used to perform actions such as calculating t
 `extract_functions.h` contains functions to extract `Defect` objects from a labelled point cloud (beam container).
 
 ## Example Use
+The following code shows how to load a PointBridge beam container, extract a vector of Delam objects, and output the area of each delam.
 ```cpp
 #include "beam_defects/Crack.h"
 #include "beam_defects/extract_functions.h"
