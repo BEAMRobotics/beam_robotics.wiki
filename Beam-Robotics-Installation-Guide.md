@@ -13,6 +13,8 @@ Beam Robotics contains installation scripts to automatically install and configu
 Before you install any beam code from github, you will need to set up an ssh key. Refer to [these instructions](https://help.github.com/en/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
 
 ### Beam Robotics full installation
+0. You will likely need to setup an ssh key on your computer to get started with Beam. Follow [Github's tutorial](https://help.github.com/en/enterprise/2.16/user/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) for help setting up an SSH key.
+
 1. Clone the Beam Robotics repo somewhere on your machine using: 
 `git clone  --recursive https://github.com/BEAMRobotics/beam_robotics.git`
    - It is recommended to clone this under a projects folder, so the location is: ~/projects/beam_robotics
