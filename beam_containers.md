@@ -3,5 +3,5 @@ This module contains containers to store data for efficient use with other Beam 
 
 ## Currently Supported Containers
 ### Bridge Inspection Containers
-`PointBridge.h` and 'ImageBridge.h'
+`PointBridge.h` and `ImageBridge.h`
 
