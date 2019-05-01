@@ -28,6 +28,31 @@ The methods in the delam class are used to perform actions such as calculating t
 `extract_functions.h` contains functions to extract `Defect` objects from a labelled point cloud (beam container).
 
 ## Example Use
-```c++
-testing
+```cpp
+#include "beam_defects/Crack.h
+#include "beam_defects/extract_functions.h"
+
+#include <beam_containers/PointBridge.h>
+
+#include <pcl/io/pcd_io.h>
+
+#include <iostream>
+#include <string>
+#include <vector>
+
+int main() {
+  // Read in the cloud data
+  pcl::PCDReader reader;
+  auto cloud = boost::make_shared<pcl::PointCloud<beam_containers::PointBridge>>();
+  reader.read("test_data/20180622-flir_delam_ptCloud.pcd", *cloud);
+
+  // Extract a vector of Delam objects
+  float threshold = 0.9;
+  std::vector<beam_defects::Delam> delam_vector_ = beam_defects::GetDelams(cloud, threshold);
+
+  // Loop through Delam objects and output their area
+  for (auto& defect : delam_vector_) {
+    std::cout << "Delam size is: " << defect.GetSize() << "m^2" << std::endl;
+  }
+}
 ```
