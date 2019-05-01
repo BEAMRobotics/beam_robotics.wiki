@@ -28,3 +28,6 @@ The methods in the delam class are used to perform actions such as calculating t
 `extract_functions.h` contains functions to extract `Defect` objects from a labelled point cloud (beam container).
 
 ## Example Use
+```c++
+testing
+```
