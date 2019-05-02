@@ -11,6 +11,7 @@ This container is similar to a typical PointXYZRGB point type. The key additions
 #### ImageBridge.h
 
 ## Example Use of Point Type Container
+Example code to load a PointBridge container from a .pcd file. Note that 
 ```cpp
 #include <beam_containers/PointBridge.h>
 
@@ -26,4 +27,3 @@ int main() {
   return 0;
 }
 ```
-
