@@ -16,6 +16,8 @@ Example code to load a PointBridge container from a .pcd file. Note that
 #include <beam_containers/PointBridge.h>
 
 #include <pcl/io/pcd_io.h>
+
+#include <boost/smart_ptr.hpp>
 ```
 ```cpp
 int main() {
