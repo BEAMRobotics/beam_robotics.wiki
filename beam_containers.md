@@ -10,3 +10,22 @@ This container is similar to a typical PointXYZRGB point type. The key additions
 
 #### ImageBridge.h
 
+## Example Use of Point Type Container
+```cpp
+#include <beam_containers/PointBridge.h>
+
+#include <pcl/io/pcd_io.h>
+
+#include <vector>
+```
+```cpp
+int main() {
+  // Read data from a PCD into a PointBridge container
+  pcl::PCDReader reader;
+  auto cloud = boost::make_shared<pcl::PointCloud<beam_containers::PointBridge>>();
+  reader.read("test_data/20180622-flir_delam_ptCloud.pcd", *cloud);
+
+  return 0;
+}
+```
+
