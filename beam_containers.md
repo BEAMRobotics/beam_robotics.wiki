@@ -15,8 +15,6 @@ This container is similar to a typical PointXYZRGB point type. The key additions
 #include <beam_containers/PointBridge.h>
 
 #include <pcl/io/pcd_io.h>
-
-#include <vector>
 ```
 ```cpp
 int main() {
