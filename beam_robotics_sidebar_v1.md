@@ -17,6 +17,7 @@
    * [Lidar Camera Calibration with Target](https://github.com/BEAMRobotics/beam_robotics/wiki/Lidar-Camera-Calibration-with-Target)
    * [Least Squares on Manifolds](https://github.com/BEAMRobotics/beam_robotics/wiki/Least-Squares-on-Manifolds-(LSOM))
 * Hardware Instructions
+   * [Connecting to Robots](https://github.com/BEAMRobotics/beam_robotics/wiki/Connecting-to-Robots)
    * [IG System Clock Synchronization](https://github.com/BEAMRobotics/beam_robotics/wiki/System-Clock-Synchronization)
    * [IG Connecting to the Internet](https://github.com/BEAMRobotics/beam_robotics/wiki/Connecting-to-the-Internet-on-Inspector-Gadget)
    * [Connecting to Swift Nav Piksi with Swift Console](https://github.com/BEAMRobotics/beam_robotics/wiki/Connnecting-to-Swift-Nav-Piksi-with-Swift-Console)
