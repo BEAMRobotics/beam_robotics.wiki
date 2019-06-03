@@ -66,4 +66,9 @@ If you want to echo topics that are being published by the robot from your local
 export ROS_MASTER_URI=http://192.168.1.11:11311 #Robot's hostname or IP
 export ROS_IP=192.168.1.50 #Your machine's wireless static IP address on the robots net
 ~~~~
+  * E.g., Or a `remote-ig.sh` script with the following inside:
+~~~~
+export ROS_MASTER_URI=http://192.168.0.10:11311 #Robot's hostname or IP
+export ROS_IP=192.168.0.50 #Your machine's wireless static IP address on the robots net
+~~~~
   * Whenever I want to remote into Roben and echo topics, I just source this file (e.g., `source remote-roben.sh`) 
