@@ -7,6 +7,7 @@ Bridge inspection containers contain information to facilitate visual inspection
 
 #### PointBridge.h
 Fields: {x,y,z,intensity,rgb,r,g,b,alpha,thermal,crack,spall,corrosion,delam}
+
 This container is similar to a typical PointXYZRGB point type. The key additions are the fields for crack, spall, delamination, and corrosion for each point. Each of these fields stores a `float` that should be between 0.0 and 1.0. This value represents the likelihood that this point represents a defect of its corresponding type. 
 
 #### ImageBridge.h
