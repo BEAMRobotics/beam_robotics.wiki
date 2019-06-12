@@ -35,7 +35,7 @@ The pinhole model with radial-tangential distoriton is equivalent to OpenCV's mo
 
  The following shows an example configuration file for a camera model, and code on how to use this module.
 
-```
+```json
 {
   "camera_type": "pinhole",
   "date": "2018_12_20",
@@ -64,7 +64,7 @@ The pinhole model with radial-tangential distoriton is equivalent to OpenCV's mo
   ]
 }
 ```
-```
+```cpp
 #include "beam_calibration/CameraModel.h"
 #include <boost/filesystem.hpp>
 
