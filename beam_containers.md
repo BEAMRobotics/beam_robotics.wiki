@@ -3,7 +3,7 @@ This module contains containers to store data for efficient use with other Beam 
 
 ## Currently Supported Containers
 ### Bridge Inspection Containers
-Bridge inspection containers contain information to facilitate visual inspection of reinforced concrete defects.  These defects include: cracks, spalls, delaminations, and corrosion stains.
+Bridge inspection containers contain information to facilitate visual inspection of reinforced concrete defects.  These defects include: cracks, spallshttps://wiki.ubuntu.com/, delaminations, and corrosion stains.
 
 #### PointBridge.h
 Fields: {x,y,z,intensity,rgb,r,g,b,alpha,thermal,crack,spall,corrosion,delam}
@@ -29,6 +29,25 @@ int main() {
   pcl::PCDReader reader;
   auto cloud = boost::make_shared<pcl::PointCloud<beam_containers::PointBridge>>();
   reader.read("test_data/20180622-flir_delam_ptCloud.pcd", *cloud);
+
+  // Example on how to assign custom points to a PointBridge container
+  auto cloud2 = boost::make_share<pcl::PointCloud<beam_containers::PointBridge>>();
+  cloud2->width = 3;
+  cloud2->height = 1;
+  cloud2->points.resize(cloud2->width * cloud2->height);
+
+  // Add example values for point bridge
+  // x,y,z,intensity,rgb,r,g,b,a,thermal,crack,spall,corrosion,delam
+  float RGB = 0, I = 0, C = 0, S = 0.7, CS = 0.2, D = 0.9;
+  uint8_t T = 100, R = 0, G = 0, B = 0, A = 0;
+ 
+  // Assign custom point
+  cloud2->points[0] = beam_containers::PointBridge{0, 0, 0, I, RGB, R, G, B, A, T, C, S, CS, D};
+  
+  // This can be wordy, so use alias
+  using PB = beam_containers::PointBridge;
+  cloud2->points[1] = PB{0.1, 0.1, 0.1, I, RGB, R, G, B, A, T, C, S, CS, D};
+  cloud2->points[2] = PB{0.2, 0.3, 0.4, I, RGB, R, G, B, A, T, C, S, CS, D};
 
   return 0;
 }
