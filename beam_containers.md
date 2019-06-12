@@ -53,7 +53,7 @@ int main() {
   // Show some output
   std::cout << cloud2->points[1].spall << std::endl; // outputs 0.7
   std::cout << cloud2->points[2].thermal << std::endl; //outputs 100
-  std::count << cloud2->points[0].delam << std::endl; // outputs 0.9
+  std::cout << cloud2->points[0].delam << std::endl; // outputs 0.9
   
   return 0;
 }
