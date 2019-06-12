@@ -42,7 +42,8 @@ int main() {
   uint8_t T = 100, R = 0, G = 0, B = 0, A = 0;
  
   // Assign custom point
-  cloud2->points[0] = beam_containers::PointBridge{0, 0, 0, I, RGB, R, G, B, A, T, C, S, CS, D};
+  cloud2->points[0] = beam_containers::PointBridge{
+    0, 0, 0, I, RGB, R, G, B, A, T, C, S, CS, D};
   
   // This can be wordy, so use alias
   using PB = beam_containers::PointBridge;
