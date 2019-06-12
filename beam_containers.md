@@ -50,6 +50,11 @@ int main() {
   cloud2->points[1] = PB{0.1, 0.1, 0.1, I, RGB, R, G, B, A, T, C, S, CS, D};
   cloud2->points[2] = PB{0.2, 0.3, 0.4, I, RGB, R, G, B, A, T, C, S, CS, D};
 
+  // Show some output
+  std::cout << cloud2->points[1].spall << std::endl; // outputs 0.7
+  std::cout << cloud2->points[2].thermal << std::endl; //outputs 100
+  std::count << cloud2->points[0].delam << std::endl; // outputs 0.9
+  
   return 0;
 }
 ```
