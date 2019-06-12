@@ -58,3 +58,4 @@ int main() {
   return 0;
 }
 ```
+For more information on custom PCL point type containers, see [PCL's point type documentation](http://pointclouds.org/documentation/tutorials/adding_custom_ptype.php).
