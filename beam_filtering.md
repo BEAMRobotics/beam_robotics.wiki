@@ -41,3 +41,31 @@ This class implements the dynamic radius outlier filter that was first published
 This filter is very similar to PCL's radius outlier removal filter, but changes the search radius for each point depending on sensor properties and distance from sensor. **This filter can only be implemented on single scans where density decreases with increased distance from sensor origin**
 
 As of now, this filter only works on  only pcl::PointCloud\<pcl::PointXYZI\> point cloud types but can be easily extended to other types if needed. 
+
+Example usage:
+
+```cpp
+
+#include "beam_filtering/DROR.h"
+#include "beam_utils/math.hpp"
+#include <pcl/io/pcd_io.h>
+
+PointCloud::Ptr input_cloud = boost::make_shared<PointCloud>();
+PointCloud::Ptr output_cloud = boost::make_shared<PointCloud>();
+std::string pcd_location = "scan.pcd";
+
+if (pcl::io::loadPCDFile<pcl::PointXYZ>(pcd_location, *input_cloud) == -1) {
+  LOG_INFO("Couldn't read pcd file:  %s\n", pcd_location.c_str());
+} else {
+  LOG_INFO("Opened file: %s", pcd_location.c_str());
+}
+beam_filtering::DROR outlier_removal;
+double min_neighbors = 3, radius_multiplier = 3, azimuth_angle = 0.16,
+       min_search_radius = 0.04;
+outlier_removal.SetRadiusMultiplier(radius_multiplier);
+outlier_removal.SetAzimuthAngle(azimuth_angle);
+outlier_removal.SetMinNeighbors(min_neighbors);
+outlier_removal.SetMinSearchRadius(min_search_radius);
+outlier_removal.Filter(*input_cloud, *output_cloud);
+
+```
