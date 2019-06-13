@@ -68,6 +68,19 @@ int main() {
 For more information on custom PCL point type containers, see [PCL's point type documentation](http://pointclouds.org/documentation/tutorials/adding_custom_ptype.php).
 
 ## Example Use of Point Type Container
-```
-test
+```cpp
+#include "beam_containers/ImageBridge.h"
+#include "beam_utils/time.hpp"
+
+beam_containers::ImageBridge img_container;
+std::string file_location = "/path/to/json";
+img_container.LoadFromJSON(file_location);
+std::string bag_name = img_container.GetBagName();
+int img_seq = img_container.GetImageSeq();
+std::string BGR_image_frame = img_container.GetBGRFrameId();
+bool is_ir_distorted = img_container.GetIRIsDistorted();
+bool is_bgr_image_set = img_container.IsBGRImageSet();
+bool is_ir_mask_set = img_container.IsIRMaskSet();
+beam::TimePoint time_point = img_container.GetTimePoint();
+
 ```
