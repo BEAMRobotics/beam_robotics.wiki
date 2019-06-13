@@ -17,7 +17,9 @@ Example usage:
 ```cpp
 #include "beam_filtering/CropBox.h"
 #include "beam_utils/math.hpp"
+```
 
+```cpp
 PointCloud::Ptr input_cloud = boost::make_shared<PointCloud>();
 PointCloud::Ptr output_cloud = boost::make_shared<PointCloud>();
 
@@ -45,11 +47,12 @@ As of now, this filter only works on  only pcl::PointCloud\<pcl::PointXYZI\> poi
 Example usage:
 
 ```cpp
-
 #include "beam_filtering/DROR.h"
 #include "beam_utils/math.hpp"
 #include <pcl/io/pcd_io.h>
+```
 
+```cpp
 PointCloud::Ptr input_cloud = boost::make_shared<PointCloud>();
 PointCloud::Ptr output_cloud = boost::make_shared<PointCloud>();
 std::string pcd_location = "scan.pcd";
