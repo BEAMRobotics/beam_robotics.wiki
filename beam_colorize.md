@@ -6,7 +6,7 @@ This module contains the colorizing techniques used in the inspection pipeline
 
 ### Colorizer (superclass)
 
-`CameraModel` is the parent class to both the Projection and Raytrace classes. This class implements the setters and creation of objects.
+`Colorizer` is the parent class to both the Projection and Raytrace classes. This class implements the setters and creation of objects.
 
 ### Projection (subclass)
 
