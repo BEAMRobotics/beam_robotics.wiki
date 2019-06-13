@@ -14,6 +14,13 @@ This container is similar to a typical PointXYZRGB point type. The key additions
 
 #### ImageBridge.h
 
+Member variables: 
+* bgr_image_ (cv::Mat), bgr_mask_ (cv::Mat), bgr_mask_method_ (string), bgr_frame_id_ (string), bgr_is_distorted_ (bool), is_bgr_image_set_ (bool), is_bgr_mask_set_ (bool)
+* ir_image_ (cv::Mat), ir_mask_ (cv::Mat), ir_mask_method_ (string), ir_frame_id_ (string), ir_is_distorted_ (bool), is_ir_image_set_ (bool), is_ir_mask_set_ (bool)
+* bag_name_ (string)
+* time_stamp_ (beam::TimePoint)
+* image_seq_ (int)
+
 ## Example Use of Point Type Container
 Example code to load a PointBridge container from a .pcd file. Note that 
 ```cpp
@@ -59,3 +66,8 @@ int main() {
 }
 ```
 For more information on custom PCL point type containers, see [PCL's point type documentation](http://pointclouds.org/documentation/tutorials/adding_custom_ptype.php).
+
+## Example Use of Point Type Container
+```
+test
+```
