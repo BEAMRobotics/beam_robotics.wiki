@@ -31,7 +31,7 @@ Before you install any beam code from github, you will need to set up an ssh key
    - E.g. `$ cd ~/projects/ros_drivers` if following the recommended file structure  
 3. Run `$ bash ./scripts/install_ig.bash`  
 
-#### Additional optional installations  
+### Additional optional installations to improve the robot 
 1. **Robot Upstart:** setup the robot to automatically be able to drive on startup (via. <http://docs.ros.org/jade/api/robot_upstart/html/>)  
 `$ rosrun robot_upstart install husky_base/launch/base.launch`
 
