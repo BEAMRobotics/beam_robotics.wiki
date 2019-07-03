@@ -43,10 +43,10 @@ Before you install any beam code from github, you will need to set up an ssh key
 3. Run `$ bash ./scripts/install.bash robot`  
    - The flag robot will tell the install script to install necessary requirements for working on the robot computer  
 
-### Component install scripts
+### Component install scripts (in development)
 * Each major component inside beam_robotics should have its own install script. 
 * If you want to install a single component without installing all of beam_robotics, clone that component and run the script using
-`bash scripts/install.sh`
+`$ bash scripts/install.sh`
 * The script should install all the dependencies you need for that component. Please open an issue in [beam_install_scripts](https://github.com/BEAMRobotics/beam_install_scripts) if that is not the case for the component you are trying to install.
 
 
