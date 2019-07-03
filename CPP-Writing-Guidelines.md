@@ -8,8 +8,8 @@ Generally, we try to stick to the google C++ guide which can be found here:
 Via <https://stackoverflow.com/questions/3002110/include-in-h-or-c-cpp>.  
    * Header include order:
        1. Header file corresponding to the .cpp file (if applicable).  
-       2. Headers from the same component.
-       3. Headers from other components.
+       2. Header files from the same component.
+       3. Header files from other components.
        4. System headers.  
 Via <https://stackoverflow.com/questions/2762568/c-c-include-header-file-order>.
 
