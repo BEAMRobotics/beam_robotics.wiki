@@ -1,5 +1,6 @@
 Beam Robotics contains installation scripts to automatically install and configure the environment for certain packages. The currently supported automatic installation scripts can be divided into:
    *  Beam Robotics full installation
+   *  Inspector gadget installation to collect scans
    *  Beam Robotics full installation on robot (to work with hardware)
    *  Component install scripts
 
