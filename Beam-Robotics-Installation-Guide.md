@@ -16,11 +16,11 @@ Before you install any beam code from github, you will need to set up an ssh key
 0. You will likely need to setup an ssh key on your computer to get started with Beam. Follow Github's tutorials for [generating an SSH key](https://help.github.com/en/enterprise/2.16/user/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and [adding an SSH key to your Github account](https://help.github.com/en/enterprise/2.16/user/articles/adding-a-new-ssh-key-to-your-github-account).
 
 1. Clone the Beam Robotics repo somewhere on your machine using:  
-`git clone  --recursive https://github.com/BEAMRobotics/beam_robotics.git`
+`$ git clone  --recursive https://github.com/BEAMRobotics/beam_robotics.git`
    - It is recommended to clone this under a projects folder, so the location is: ~/projects/beam_robotics
 2. Navigate to the beam_robotics folder  
    - E.g. `$ cd ~/projects/beam_robotics` if following recommended file structure
-3. Run `bash ./scripts/install.bash`
+3. Run `$ bash ./scripts/install.bash`
 
 ### Ros_divers install to collect scans with inspector gadget  
 1. Clone the ros_drivers repo on the robot computer  
