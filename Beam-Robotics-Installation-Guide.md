@@ -19,16 +19,16 @@ Before you install any beam code from github, you will need to set up an ssh key
 `git clone  --recursive https://github.com/BEAMRobotics/beam_robotics.git`
    - It is recommended to clone this under a projects folder, so the location is: ~/projects/beam_robotics
 2. Navigate to the beam_robotics folder  
-   - E.g. `cd ~/projects/beam_robotics` if following recommended file structure
+   - E.g. `$ cd ~/projects/beam_robotics` if following recommended file structure
 3. Run `bash ./scripts/install.bash`
 
 ### Ros_divers install to collect scans with inspector gadget  
 1. Clone the ros_drivers repo on the robot computer  
-`git clone -- recursive https://github.com/BEAMRobotics/ros_drivers.git`  
+`$ git clone -- recursive https://github.com/BEAMRobotics/ros_drivers.git`  
    - It is recommended to clone this under a projects folder, so the location is: ~/projects/ros_drivers  
 2. Navigate to the ros_drivers folder  
-   - E.g. `cd ~/projects/ros_drivers` if following the recommended file structure  
-3. Run `bash ./scripts/install_ig.bash`  
+   - E.g. `$ cd ~/projects/ros_drivers` if following the recommended file structure  
+3. Run `$ bash ./scripts/install_ig.bash`  
 
 #### Additional optional installations  
 1. Setup the robot to automatically be able to drive on startup (via. <http://docs.ros.org/jade/api/robot_upstart/html/>)  
@@ -36,11 +36,11 @@ Before you install any beam code from github, you will need to set up an ssh key
 
 ### Beam Robotics full installation on robot (outdated)  
 1. Clone the Beam Robotics repo on the robot:  
-`git clone  --recursive https://github.com/BEAMRobotics/beam_robotics.git`  
+`$ git clone  --recursive https://github.com/BEAMRobotics/beam_robotics.git`  
    - It is recommended to clone this under a projects folder, so the location is: ~/projects/beam_robotics  
 2. Navigate to the beam_robotics folder  
-   - E.g. `cd ~/projects/beam_robotics` if following recommended file structure  
-3. Run `bash ./scripts/install.bash robot`  
+   - E.g. `$ cd ~/projects/beam_robotics` if following recommended file structure  
+3. Run `$ bash ./scripts/install.bash robot`  
    - The flag robot will tell the install script to install necessary requirements for working on the robot computer  
 
 ### Component install scripts
