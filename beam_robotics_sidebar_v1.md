@@ -31,6 +31,7 @@
    * [C++ Writing Guidelines](https://github.com/BEAMRobotics/beam_robotics/wiki/CPP-Writing-Guidelines)
    * [Clang formatting](https://github.com/BEAMRobotics/beam_robotics/wiki/Clang-Formatting)
    * [Creating New Repositories](https://github.com/BEAMRobotics/beam_robotics/wiki/Creating-New-Repositories)
+   * [Pull Requests Template](https://github.com/BEAMRobotics/beam_robotics/wiki/Pull-Request-Template)
 * [PoTree Maps](https://github.com/BEAMRobotics/beam_robotics/wiki/Adding-Point-Clouds)
 * [Supported Hardware](https://github.com/BEAMRobotics/beam_robotics/wiki/Supported-Hardware) 
 * Additional Resources
