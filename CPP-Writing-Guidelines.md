@@ -3,7 +3,7 @@
 If we don't have our own rule, try to stick to the google C++ guide which can be found here:
    * https://google.github.io/styleguide/cppguide.html
 
-## Other general rules:
+## Our general rules:
 ### Headers
    * Put as many `#includes` as possible in the .cpp file and as little as possible in the .hpp file. The includes in the .cpp are only included when that one file is compiled, but the includes for the .hpp have to be included by every file that uses it.  
 Via <https://stackoverflow.com/questions/3002110/include-in-h-or-c-cpp>.  
@@ -14,9 +14,7 @@ Via <https://stackoverflow.com/questions/3002110/include-in-h-or-c-cpp>.
        4. System headers.  
 Via <https://stackoverflow.com/questions/2762568/c-c-include-header-file-order>.
 
-
-
-## Some Beamer Specific things:
+### Naming Conventions
 
    * All C++ variables are named with lower case, and underscores between words (e.g., variable_name)
    * For **private** member variables, add an extra underscore at the end of the variable (e.g., private_variable_name_)
