@@ -3,7 +3,7 @@
 Generally, we try to stick to the google C++ guide which can be found here:
    * https://google.github.io/styleguide/cppguide.html
 
-### Some more general rules for code efficiency:
+### Other general rules for code efficiency:
    * Put as many `#includes` as possible in the .cpp file and as little as possible in the .hpp file. The includes in the .cpp are only included when that one file is compiled, but the includes for the .hpp have to be included by every file that uses it.  
 Via <https://stackoverflow.com/questions/3002110/include-in-h-or-c-cpp>.  
    * Header include order:
