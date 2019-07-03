@@ -15,33 +15,33 @@ Before you install any beam code from github, you will need to set up an ssh key
 ### Beam Robotics full installation
 0. You will likely need to setup an ssh key on your computer to get started with Beam. Follow Github's tutorials for [generating an SSH key](https://help.github.com/en/enterprise/2.16/user/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and [adding an SSH key to your Github account](https://help.github.com/en/enterprise/2.16/user/articles/adding-a-new-ssh-key-to-your-github-account).
 
-1. Clone the Beam Robotics repo somewhere on your machine using: 
+1. Clone the Beam Robotics repo somewhere on your machine using:  
 `git clone  --recursive https://github.com/BEAMRobotics/beam_robotics.git`
    - It is recommended to clone this under a projects folder, so the location is: ~/projects/beam_robotics
-2. Navigate to the beam_robotics folder
+2. Navigate to the beam_robotics folder  
    - E.g. `cd ~/projects/beam_robotics` if following recommended file structure
 3. Run `bash ./scripts/install.bash`
 
-### Ros_divers install to collect scans with inspector gadget
-1. Clone the ros_drivers repo on the robot computer
-`git clone -- recursive https://github.com/BEAMRobotics/ros_drivers.git`
-   - It is recommended to clone this under a projects folder, so the location is: ~/projects/ros_drivers
-2. Navigate to the ros_drivers folder
-   - E.g. `cd ~/projects/ros_drivers` if following the recommended file structure
-3. Run `bash ./scripts/install_ig.bash`
+### Ros_divers install to collect scans with inspector gadget  
+1. Clone the ros_drivers repo on the robot computer  
+`git clone -- recursive https://github.com/BEAMRobotics/ros_drivers.git`  
+   - It is recommended to clone this under a projects folder, so the location is: ~/projects/ros_drivers  
+2. Navigate to the ros_drivers folder  
+   - E.g. `cd ~/projects/ros_drivers` if following the recommended file structure  
+3. Run `bash ./scripts/install_ig.bash`  
 
-#### Additional optional installations
-1. Setup the robot to automatically be able to drive on startup (via. <http://docs.ros.org/jade/api/robot_upstart/html/>)
+#### Additional optional installations  
+1. Setup the robot to automatically be able to drive on startup (via. <http://docs.ros.org/jade/api/robot_upstart/html/>)  
 `$ rosrun robot_upstart install husky_base/launch/base.launch`
 
-### Beam Robotics full installation on robot (outdated)
-1. Clone the Beam Robotics repo on the robot: 
-`git clone  --recursive https://github.com/BEAMRobotics/beam_robotics.git`
-   - It is recommended to clone this under a projects folder, so the location is: ~/projects/beam_robotics
-2. Navigate to the beam_robotics folder
-   - E.g. `cd ~/projects/beam_robotics` if following recommended file structure
-3. Run `bash ./scripts/install.bash robot`
-   - The flag robot will tell the install script to install necessary requirements for working on the robot computer
+### Beam Robotics full installation on robot (outdated)  
+1. Clone the Beam Robotics repo on the robot:  
+`git clone  --recursive https://github.com/BEAMRobotics/beam_robotics.git`  
+   - It is recommended to clone this under a projects folder, so the location is: ~/projects/beam_robotics  
+2. Navigate to the beam_robotics folder  
+   - E.g. `cd ~/projects/beam_robotics` if following recommended file structure  
+3. Run `bash ./scripts/install.bash robot`  
+   - The flag robot will tell the install script to install necessary requirements for working on the robot computer  
 
 ### Component install scripts
 * Each major component inside beam_robotics should have its own install script. 
