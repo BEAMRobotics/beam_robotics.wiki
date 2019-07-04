@@ -15,7 +15,7 @@ Use the following instructions to connect to Swift Nav Piksi with Swift Console.
    - Click on the network symbol in the top right corner and select `Edit Connections...`
    - Add a new connection of type `Ethernet`
    - Navigate to the `Ethernet` tab
-   - Under `Device`, select the correct port the gps is connected to
+   - Under `Device`, select the correct port the gps is connected to (as shown by the `ifconfig` command)
    - Navigate to `IPv4` settings tab
    - Change the method to `manual`
    - Add a connection with address `192.168.0.223` and the Netmask should be `24`
