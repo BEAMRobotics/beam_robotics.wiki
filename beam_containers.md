@@ -21,7 +21,7 @@ Member variables:
 * time_stamp_ (beam::TimePoint)
 * image_seq_ (int)
 
-## Example Use of Point Type Container
+## Example Use of Beam Point Container
 Example code to load a PointBridge container from a .pcd file. Note that 
 ```cpp
 #include <beam_containers/PointBridge.h>
@@ -67,7 +67,7 @@ int main() {
 ```
 For more information on custom PCL point type containers, see [PCL's point type documentation](http://pointclouds.org/documentation/tutorials/adding_custom_ptype.php).
 
-## Example Use of Point Type Container
+## Example Use of Beam Image Container
 ```cpp
 #include "beam_containers/ImageBridge.h"
 #include "beam_utils/time.hpp"
