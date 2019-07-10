@@ -34,7 +34,7 @@ Before you install any beam code from github, you will need to set up an ssh key
 ### Additional optional installations to improve the robot 
 1. **Robot Upstart:** setup the robot to automatically be able to drive on startup (via. <http://docs.ros.org/jade/api/robot_upstart/html/>)  
 `$ rosrun robot_upstart install husky_base/launch/base.launch`  
-One robot_upstart is installed base.launch should launch on startup. It can also be controlled manually using:  
+Once robot_upstart is installed base.launch should launch on startup. It can also be controlled manually using:  
 `$ sudo service husky start`  
 `$ sudo service husky stop` 
 
