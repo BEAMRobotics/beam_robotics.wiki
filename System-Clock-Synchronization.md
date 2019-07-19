@@ -1,3 +1,5 @@
+## THIS METHOD IS NO LONGER USED
+
 The following process should be used to synchronize the system clock. 
 
 1. Ensure that the following are installed:
