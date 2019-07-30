@@ -102,7 +102,7 @@ frame_id = name of camera being calibrated
 
 ### Adding Transforms
 
-When using a TfTree Object to with both static and dynamic transforms, add static transforms first by calling `LoadJSON()` function, then, add dynamic transforms by calling `AddTransform()` functions.
+When using a TfTree Object to with both static and dynamic transforms, add static transforms first by calling `LoadJSON()` function, then, add dynamic transforms by calling `AddTransform()` function.
 
 ### Getting Transforms
 
