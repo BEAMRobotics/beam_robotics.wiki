@@ -98,6 +98,34 @@ height/width = dimensions of calibration board
 
 frame_id = name of camera being calibrated
 
+## TfTree Object Usage
+
+### Adding Transforms
+
+When using a TfTree Object to with both static and dynamic transforms, add static transforms first by calling `LoadJSON()` function, then, add dynamic transforms by calling `AddTransform()` functions.
+
+### Getting Transforms
+
+Call `GetTransformEigen()` to get transforms in `Eigen::Affine3d` format:
+
+```
+// Getting a static Eigen::Affine3d transform
+Eigen::Affine3d T = tf_tree.GetTransformEigen(to_frame, from_frame);
+
+// Getting a dynamic Eigen::Affine3d transform
+Eigen::Affine3d T = tf_tree.GetTransformEigen(to_frame, from_frame, lookup_time);
+```
+
+Call `GetTransformROS()` to get transforms in `geometry_msgs::TransformStamped` format:
+
+```
+// Getting a static Eigen::Affine3d transform
+geometry_msgs::TransformStamped T_msg = tf_tree.GetTransformROS(to_frame, from_frame);
+
+// Getting a dynamic Eigen::Affine3d transform
+geometry_msgs::TransformStamped T_msg = tf_tree.GetTransformROS(to_frame, from_frame, lookup_time);
+```
+
 ## References
 
 1. J. Kannala and S. Brandt (2006). A Generic Camera Model and Calibration Method for Conventional, Wide-Angle, and Fish-Eye Lenses, IEEE Transactions on Pattern Analysis and Machine Intelligence, vol. 28, no. 8, pp. 1335-1340
