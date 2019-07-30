@@ -119,10 +119,10 @@ Eigen::Affine3d T = tf_tree.GetTransformEigen(to_frame, from_frame, lookup_time)
 Call `GetTransformROS()` to get transforms in `geometry_msgs::TransformStamped` format:
 
 ```
-// Getting a static Eigen::Affine3d transform
+// Getting a static geometry_msgs::TransformStamped transform
 geometry_msgs::TransformStamped T_msg = tf_tree.GetTransformROS(to_frame, from_frame);
 
-// Getting a dynamic Eigen::Affine3d transform
+// Getting a dynamic geometry_msgs::TransformStamped transform
 geometry_msgs::TransformStamped T_msg = tf_tree.GetTransformROS(to_frame, from_frame, lookup_time);
 ```
 
