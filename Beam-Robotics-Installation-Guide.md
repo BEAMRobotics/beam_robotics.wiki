@@ -23,7 +23,7 @@ Before you install any beam code from github, you will need to set up an ssh key
    - E.g. `$ cd ~/projects/beam_robotics` if following recommended file structure
 3. Run `$ bash ./scripts/install.bash`
 
-### Ros_divers install to collect scans with inspector gadget  
+### Ros_drivers install to collect scans with inspector gadget  
 1. Clone the ros_drivers repo on the robot computer  
 `$ git clone --recursive https://github.com/BEAMRobotics/ros_drivers.git`  
    - It is recommended to clone this under a projects folder, so the location is: ~/projects/ros_drivers  
