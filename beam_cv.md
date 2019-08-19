@@ -13,3 +13,5 @@ This file contains commonly used functions including morphological operations, s
 ### DepthMap.cpp
 
 This class represents a point cloud as a depth image. It contains operations to convert between point clouds and depth images, means of upsampling the depth data, and performing geometric calculations on the depth data.
+
+## Example Usage
