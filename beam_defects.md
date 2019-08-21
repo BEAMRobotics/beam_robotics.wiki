@@ -8,7 +8,7 @@ This module contains classes and functions to extract and interact with defects 
 `Defect` is a pure virtual class that acts as a superclass to Crack, Spall, Delam, and Corrosion. Each sublcass will contain a PointXYZ point cloud that represents a single defect instance. The subclasses will implement the superclasse's methods, such as GetSize(), to suit the specific subclass (e.g. GetSize() returns area for Delam but length for Crack). 
 
 #### Crack (subclass)
-The methods in the crack class are used to perform actions such as calculating the crack size (length). The crack OSIM severity is currently under development. 
+The methods in the crack class are used to perform actions such as calculating the crack size (length). The crack OSIM severity calculation is explained below.
 
 #### Spall (subclass)
 The methods in the spall class are used to perform actions such as calculating the spall size (area). The spall OSIM severity can also be calculated automatically. The severity categories are based on the [OSIM Manual](https://www.ogra.org/files/OSIM%20April%202008.pdf).
@@ -57,3 +57,18 @@ int main() {
   return 0;
 }
 ```
+
+## Crack Calculation Algorithm
+
+The crack width and length are calculated using an adaptive sliding window along the crack skeleton. The algorithm is broken into the following steps:
+1. Find absolute endpoints of the crack skeleton.
+2. Fit window to the initial starting point.
+3. For each window:
+    1. find the endpoint by searching all sides that the starting point is not on
+    2. add these two points to a list
+    3. calculate slope of crack within the window using these two points
+    4. depending on the slope of the crack, measure width of crack vertically or horizontally across the window using the associated depth map, add this width to a list
+4. Repeat until no endpoint is found within the window
+5. Calculate euclidean distance of each endpoint using the DepthMap to get the length estimate
+6. Take an average of the list containing the widths to get the width estimate
+7. Return size of crack as length times width
