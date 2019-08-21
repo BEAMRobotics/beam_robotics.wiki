@@ -9,7 +9,7 @@ Welcome on board new Beamer! This page will help you learn everything you need t
 * If you have never used Slack, it's pretty easy to use, but here is a quick [intro video](https://youtu.be/9RJZMSsH7-g)
 * For now, we are using the SDIC lab slack team (uw-sdic.slack.com)
 * Ask Nick Charron for an invite to the channel. The invite will ask you to install the program if you don't already have it, and will refer you to the proper link. It will also ask you to create an account.
-* Once you have installed it, created an account and joined the SDIC team
+* Once you have installed it, created an account and join the SDIC team
 * Basecamp can be installed on your phone and/or computer. We suggest installing it on all your devices.
 
 ### Google Calendar
