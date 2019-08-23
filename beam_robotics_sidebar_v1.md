@@ -11,6 +11,7 @@
    * [beam\_filtering](https://github.com/BEAMRobotics/beam_robotics/wiki/beam_filtering)
    * [beam\_utils](https://github.com/BEAMRobotics/beam_robotics/wiki/beam_utils)
    * [beam\_cv](https://github.com/BEAMRobotics/beam_robotics/wiki/beam_cv)
+   * [beam\_matching](https://github.com/BEAMRobotics/beam_robotics/wiki/beam_matching)
 * Mapping
    * [Graph SLAM](https://github.com/BEAMRobotics/beam_robotics/wiki/Graph_SLAM)
    * [EKF SLAM](https://github.com/BEAMRobotics/beam_robotics/wiki/EKF_SLAM)
