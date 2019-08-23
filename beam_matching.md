@@ -118,7 +118,7 @@ Example usage:
 PointCloud::Ptr ref_cloud = boost::make_shared<PointCloud>();
 PointCloud::Ptr target_cloud = boost::make_shared<PointCloud>();
 
-std::string config_path = "ndt_config.json";
+std::string config_path = "gicp_config.json";
 GicpMatcherParams params(config_path);
 GicpMatcher matcher(params);
 
