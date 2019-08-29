@@ -60,7 +60,7 @@ sshmount(){
 **Note:** When you are finished with the robot, you need to un-mount the directory
   * e.g., `sudo umount -f /home/steve/robots/roben`
 ## Echoing Robot ROS Topics
-If you want to echo topics that are being published by the robot from your local machine (e.g., for visualizing data in real time), you need to change some environment variables so that when you run `roscore` on your machine it knows to look at the robot. I make shell scripts that set these variables for both robots:
+If you want to echo topics that are being published by the robot from your local machine (e.g., for visualizing data in real time), you need to change some environment variables so that when you run `roscore` on your machine it knows to look at the robot. Shell scripts have been made that set these variables for both robots:
   * E.g., I keep a `remote-roben.sh` script with the following inside:
 ~~~~
 export ROS_MASTER_URI=http://192.168.1.11:11311 #Robot's hostname or IP
