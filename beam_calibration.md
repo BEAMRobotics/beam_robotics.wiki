@@ -10,7 +10,7 @@ This module contains the camera and distortion models to model real world camera
 
 ### LadybugCamera (subclass)
 
-`LadybugCamera` implements out CameraModel API using the SDK from Flir found here: https://www.flir.ca/products/ladybug-sdk/
+`LadybugCamera` implements our CameraModel API using the SDK from Flir found here: https://www.flir.ca/products/ladybug-sdk/
 
 ### PinholeCamera (subclass)
 
