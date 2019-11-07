@@ -29,7 +29,7 @@ This module contains the camera and distortion models to model real world camera
 `Equidistant` is a subclass implementing the methods in Distortion.
 
 ### Info
-The pinhole model with radial-tangential distoriton is equivalent to OpenCV's model, and with equidistant distortion is equivalent to OpenCV's fisheye model.
+The pinhole model with radial-tangential distortion is equivalent to OpenCV's model, and with equidistant distortion is equivalent to OpenCV's fisheye model.
 
 ## Example Use
 
