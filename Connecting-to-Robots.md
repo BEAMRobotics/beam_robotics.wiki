@@ -1,4 +1,5 @@
 ## Initial Setup - Connecting To Robot
+0. Turn on the robot and turn on the robot's computer
 1. Connect to the robot's wireless network
 2. Add the robot IP / hostname to your `/etc/hosts` file
   * roben: `192.168.1.11 roben`
