@@ -1,6 +1,7 @@
 * [Home](https://github.com/BEAMRobotics/beam_robotics/wiki)
 * [On-Boarding](https://github.com/BEAMRobotics/beam_robotics/wiki/On-Boarding)
 * [Installation Guide](https://github.com/BEAMRobotics/beam_robotics/wiki/Beam-Robotics-Installation-Guide)
+   * [Kalibr Installation Guide](https://github.com/BEAMRobotics/beam_robotics/wiki/Kalibr-Installation-Guide)
 * [Downloads](https://github.com/BEAMRobotics/beam_robotics/wiki/Downloads)
 * Inspection
 * Libbeam
