@@ -110,3 +110,4 @@ At this point, you should already be aware we use Github for all our code manage
    * [C++ writing guidelines ](https://github.com/BEAMRobotics/beam_robotics/wiki/CPP-Writing-Guidelines)
    * [Code formatting](https://github.com/BEAMRobotics/beam_robotics/wiki/Clang-Formatting)
    * If you need to learn ROS, see [ROS Tutorials](https://github.com/BEAMRobotics/beam_robotics/wiki/ROS-Tutorials)
+   * [3D geometry notation guidelines](http://paulfurgale.info/news/2014/6/9/representing-robot-pose-the-good-the-bad-and-the-ugly)
