@@ -53,13 +53,13 @@ There are two important things to consider before running this program: (1) bag 
 
 ### 1. bag pre-processing:
 
-Each bag needs to be pre-processed to ensure we can initialze the pose graph well enough to run the optimizer. If we don't have a 'decent' guess of the robot trajetory, the mapping will not work. The poses can either be initialized using odometry messages or gps/imu messages. The later is only recommended if you have a high quality GPS/IMU system such as the Novatel Span. Using regular GPS + IMU will usually not give accurate enough results to properly initialize the graph. The other alternative is to produce odometry messages using any other slam software. The two options available inside beam_robotics are:
+Each bag needs to be pre-processed to ensure we can initialze the pose graph well enough to run the optimizer. If we don't have a 'decent' guess of the robot trajectory, the mapping will not work. The poses can either be initialized using odometry messages or gps/imu messages. The later is only recommended if you have a high quality GPS/IMU system such as the Novatel Span. Using regular GPS + IMU will usually not give accurate enough results to properly initialize the graph. The other alternative is to produce odometry messages using any other slam software. The two options available inside beam_robotics are:
 
   a. EKF SLAM: https://github.com/BEAMRobotics/ig_online_mapping (wiki: https://github.com/BEAMRobotics/beam_robotics/wiki/EKF_SLAM)
 
   b. LOAM: https://github.com/BEAMRobotics/loam_velodyne (wiki: https://github.com/BEAMRobotics/beam_robotics/wiki/LOAM) 
 
-  Note: The is a shell script (collect_loam_gs_bag.sh) that you can run to pre-process a bag with LOAM automatically.
+  Note: There is a shell script (collect_loam_gs_bag.sh) that you can run to pre-process a bag with LOAM automatically.
 
 ### 2. config file: 
 
