@@ -8,7 +8,7 @@ Via <https://stackoverflow.com/questions/3002110/include-in-h-or-c-cpp>.
 
     1. Header file corresponding to the .cpp file (if applicable). This will ensure that your header doesn't depend on the order in wihch is was included
     2. All C standard library and UNIX includes: #include <sys/time.h>
-    3. All c++ standard lib includes: #include <iostream>
+    3. All C++ standard lib includes: #include <iostream>
     4. All third-party open source inclused: #include <pcl/point_types.h>
     5. All our software includes
     6. All above categories should be ordered alphabetically for readibility
