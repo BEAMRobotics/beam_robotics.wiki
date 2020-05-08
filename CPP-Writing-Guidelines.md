@@ -1,13 +1,17 @@
 ## Our general rules:
 ### Headers
-   * Put as many `#includes` as possible in the .cpp file and as little as possible in the .hpp file. The includes in the .cpp are only included when that one file is compiled, but the includes for the .hpp have to be included by every file that uses it.  
+* All include files must have a single-inclusion guard using either #pragmas once or #ifndef MYPROJECT_FOO_BAR_H
+* For the #ifndef approach, the name of the identifier to test on should be derived from the library/component name and the filename to make sure it's unique. E.g., libbeam/beam_cv/raycast.h should be #ifndef BEAM_CV_RAYCAST_H
+*  Put as many `#includes` as possible in the .cpp file and as little as possible in the .h file. The includes in the .cpp are only included when that one file is compiled, but the includes for the .h have to be included by every file that uses it.  
 Via <https://stackoverflow.com/questions/3002110/include-in-h-or-c-cpp>.  
-   * Header include order:
-       1. Header file corresponding to the .cpp file (if applicable).  
-       2. Header files from the same component.
-       3. Header files from other components.
-       4. System headers.  
-Via <https://stackoverflow.com/questions/2762568/c-c-include-header-file-order>.
+* Header include order:
+       1. Header file corresponding to the .cpp file (if applicable). This will ensure that your header doesn't depend on the order in wihch is was included
+       2. All C standard library and UNIX includes: #include <sys/time.h>
+       3. All c++ standard lib includes: #include <iostream>
+       4. All third-party open source inclused: #include <pcl/point_types.h>
+       5. All our software includes
+       6. All above categories should be ordered alphabetically for readibility
+       7. All using and using namespace declerations
 
 ### Naming Conventions
 
