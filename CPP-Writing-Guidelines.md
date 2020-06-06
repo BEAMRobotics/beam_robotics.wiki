@@ -6,11 +6,11 @@
 Via <https://stackoverflow.com/questions/3002110/include-in-h-or-c-cpp>.  
 * Header include order:
 
-    1. Header file corresponding to the .cpp file (if applicable). This will ensure that your header doesn't depend on the order in which is was included
+    1. Header file corresponding to the .cpp file (if applicable). This will ensure that your header doesn't depend on the order in which is was included (use <file.h> not "file.h")
     2. All C standard library and UNIX includes: #include <sys/time.h>
     3. All C++ standard lib includes: #include <iostream>
     4. All third-party open source inclused: #include <pcl/point_types.h>
-    5. All our software includes
+    5. All our software includes (use <file.h> not "file.h")
     6. All above categories should be ordered alphabetically for readibility
     7. All using and using namespace declerations
 
