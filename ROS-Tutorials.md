@@ -8,3 +8,6 @@ Here is a list of useful ROS tutorials. They have been ordered based on the orde
 4. Jackal specific: http://www.clearpathrobotics.com/assets/guides/jackal/
 5. Heron simulator: https://www.clearpathrobotics.com/blog/2019/01/heron-usv-gets-a-new-simulator/
 6. Husky GPS Waypoint Navigation: http://www.clearpathrobotics.com/assets/guides/husky/HuskyGPSWaypointNav.html
+
+After some experience with ROS, we recommend taking a read through _A Systematic Approach to Learning Robot Programming with ROS_ which is the most comprehensive guide to familiarize yourself with ROS:
+https://www.dropbox.com/s/dgca5uqi1c741on/A%20Systematic%20Approach%20to%20Learning%20Robot%20Programming%20with%20ROS.pdf?dl=0
