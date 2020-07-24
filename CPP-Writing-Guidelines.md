@@ -1,6 +1,6 @@
 ## Our general rules:
 ### Headers
-* All include files must have a single-inclusion guard using either #pragmas once or #ifndef MYPROJECT_FOO_BAR_H
+* All include files must have a single-inclusion guard using either #pragma once or #ifndef MYPROJECT_FOO_BAR_H at the top of the header file (the former is preferred) 
 * For the #ifndef approach, the name of the identifier to test on should be derived from the library/component name and the filename to make sure it's unique. E.g., libbeam/beam_cv/raycast.h should be #ifndef BEAM_CV_RAYCAST_H
 *  Put as many `#includes` as possible in the .cpp file and as little as possible in the .h file. The includes in the .cpp are only included when that one file is compiled, but the includes for the .h have to be included by every file that uses it.  
 Via <https://stackoverflow.com/questions/3002110/include-in-h-or-c-cpp>.  
