@@ -1,10 +1,8 @@
 # On-Boarding
 
-Welcome on board new Beamer! This page will help you learn everything you need to get started here at Beam Robotics. We will go over the programs we use and how you can get access, as well as the general software structure including how to contribute and how to access all our data. Please read through this carefully, do all the steps, and have a skim through this whole wiki. If you have any questions about the on-boarding process, please feel free to ask the founders (Steve, Evan, or Nick). Feedback will also be appreciated so we can make this process easier for future staff.
+Welcome on board new Beamer! This page will help you learn everything you need to get started here at Beam Robotics. We will go over the programs we use and how you can get access, the general software structure including how to contribute and how to access all our data, and our current approach to meetings. Please read through this carefully, do all the steps, and have a skim through this whole wiki. If you have any questions about the on-boarding process, please feel free to ask the founders (Steve, Evan, or Nick). Feedback will also be appreciated so we can make this process easier for future staff.
 
-## Programs:
-
-### Microsoft Teams
+## Microsoft Teams
 * We use Teams for all internal communication (wohoo no emails)
 * If you have never used Teams, it's pretty easy to use, but here is a quick [intro video](https://youtu.be/2Ojm-SkL_zE).
 * Ask Nick Charron for an invite to the team. Nick will need your email address to add you.  If you are using an email address not on the uwaterloo.ca domain, you will appear as a guest.
@@ -20,29 +18,7 @@ Welcome on board new Beamer! This page will help you learn everything you need t
 * Robotics - General has a Trello integration, which can be found under "Time Management" in the channel's nav bar.  Trello is a lightweight, web-based Kanban implementation.
 * GitHub issues are used to track codebase tasks, provide detailed information, get help, and link pull requests.  Further information on GitHub workflow is found below.
 
-### Server (NAS) Access
-
-All of our data is stored on the SDIC's Network Attached Storage. There is a Universal folder which is where we keep all shared data. Everyone should have access to this folder. If you are temporary staff, please ask Nick Charron for access to this folder. You will get a Guest username and password. 
-
-To use the NAS, make sure you are on the school network. If you are on campus and connected to Eduroam, SDIC_Robots or hardwired, you should be good. If you are off campus, you will need to connect to the network through VPN. See [UW's instructions](https://uwaterloo.ca/information-systems-technology/services/virtual-private-network-vpn) for connecting through VPN.
-  
-Once you are on the network, you can connect to the server using one of the following addresses (along with your username and password):
-   * Windows: \\\sdiclabn.uwaterloo.ca\Universal
-   * Ubuntu: smb://sdiclabn.uwaterloo.ca/universal
-
-If asked for the Domain, use CIVIL
-
-All temporary staff, please use the following credentials:
-   * username: sdiccoop
-   * password: SD!Cl@b2019
-
-Please be careful to follow the same storage structure and file naming convention that is used. Spend some time looking around to get familiar with where/how everything is stored. You will find the following things stored on the NAS (among others):
-   * ROS bags
-   * Maps
-   * Videos
-   * Photos
-
-### Github
+## Github
 
 At this point, you should already be aware we use Github for all our code management. You should also be a part of our BEAMRobotics Organization (if not, ask one of the founders to add you). This section will briefly go over some important things to know before starting to contribute.
 
@@ -97,7 +73,48 @@ At this point, you should already be aware we use Github for all our code manage
 
    **Note** All code in libbeam needs to have tests
 
-**Other Important Resources**
+## Server (NAS) Access
+
+All of our data is stored on the SDIC's Network Attached Storage. There is a Universal folder which is where we keep all shared data. Everyone should have access to this folder. If you are temporary staff, please ask Nick Charron for access to this folder. You will get a Guest username and password. 
+
+To use the NAS, make sure you are on the school network. If you are on campus and connected to Eduroam, SDIC_Robots or hardwired, you should be good. If you are off campus, you will need to connect to the network through VPN. See [UW's instructions](https://uwaterloo.ca/information-systems-technology/services/virtual-private-network-vpn) for connecting through VPN.
+  
+Once you are on the network, you can connect to the server using one of the following addresses (along with your username and password):
+   * Windows: \\\sdiclabn.uwaterloo.ca\Universal
+   * Ubuntu: smb://sdiclabn.uwaterloo.ca/universal
+
+If asked for the Domain, use CIVIL
+
+All temporary staff, please use the following credentials:
+   * username: sdiccoop
+   * password: SD!Cl@b2019
+
+Please be careful to follow the same storage structure and file naming convention that is used. Spend some time looking around to get familiar with where/how everything is stored. You will find the following things stored on the NAS (among others):
+   * ROS bags
+   * Maps
+   * Videos
+   * Photos
+
+## Meetings
+
+Meetings are divided into three main categories: stand-ups, project specific meetings, and whiteboard sessions.
+
+#### Stand-ups
+* Stand-ups occur at the beginning of each week.  Stand-ups are high-level and meant to communicate information that is relevant to most or all of the team.  
+* Each person is expected to give a brief summary of what they're working on so everyone is aware of what's happening around the team, and blocks can be cleared up.
+* Stand-ups are short and to the point so people can get to work.
+
+#### Project specific meetings
+* Each project team within Robotics has a one hour time slot designated each week for a project specific meeting.  These meetings are attached to project channels, so you will receive invites based on your channel membership.
+* The team lead is responsible for communicating whether the meeting is necessary each week, and for leading the meeting.
+* These meetings are meant to keep the project on track and block out time each week that the team lead knows the whole team will be available.
+
+#### Whiteboard sessions
+* Whiteboard sessions are weekly learning opportunities intended to give the team a chance to learn about something new together.  Each week, a presenter is designated to pick a topic and present in a seminar format. 
+* Topics can include programming, methods, math, or anything that is relevant to people working on the team.
+
+
+## Other Important Resources
    * [C++ writing guidelines ](https://github.com/BEAMRobotics/beam_robotics/wiki/CPP-Writing-Guidelines)
    * [Code formatting](https://github.com/BEAMRobotics/beam_robotics/wiki/Clang-Formatting)
    * If you need to learn ROS, see [ROS Tutorials](https://github.com/BEAMRobotics/beam_robotics/wiki/ROS-Tutorials)
