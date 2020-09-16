@@ -6,13 +6,13 @@ Welcome on board new Beamer! This page will help you learn everything you need t
 
 ### Microsoft Teams
 * We use Teams for all internal communication (wohoo no emails)
-* If you have never used Teams, it's pretty easy to use, but here is a quick [intro video](https://youtu.be/2Ojm-SkL_zE)
+* If you have never used Teams, it's pretty easy to use, but here is a quick [intro video](https://youtu.be/2Ojm-SkL_zE).
 * Ask Nick Charron for an invite to the team. Nick will need your email address to add you.  If you are using an email address not on the uwaterloo.ca domain, you will appear as a guest.
 * All channels are private by default, meaning that you will need to communicate with Nick to join channels that are relevant to you.
 
 #### Calendar
-* Calendars and events are also managed through Teams.  Teams events are created in the Calendar tab.
-* If you schedule any meetings, please add them to this calendar and add a location
+* Calendars and events are also managed through Teams.  Teams events integrate with Office, so you'll see the events in your Outlook calendar and will use the familiar invite system.
+* Teams events are created in the Calendar tab.  If you schedule any meetings, please add them to this calendar and add a location
 * You can invite individuals to a meeting, or you can include a channel.  Only include private channels, as the inclusion of a public channel will send an email to every single member of the SDIC team.
 
 #### Project Management
