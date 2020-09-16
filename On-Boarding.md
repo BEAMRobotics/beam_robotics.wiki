@@ -4,30 +4,21 @@ Welcome on board new Beamer! This page will help you learn everything you need t
 
 ## Programs:
 
-### Slack
-* We use Slack for all internal communication (wohoo no emails)
-* If you have never used Slack, it's pretty easy to use, but here is a quick [intro video](https://youtu.be/9RJZMSsH7-g)
-* For now, we are using the SDIC lab slack team (uw-sdic.slack.com)
-* Ask Nick Charron for an invite to the channel. The invite will ask you to install the program if you don't already have it, and will refer you to the proper link. It will also ask you to create an account.
-* Once you have installed it, created an account and join the SDIC team
-* Basecamp can be installed on your phone and/or computer. We suggest installing it on all your devices.
+### Microsoft Teams
+* We use Teams for all internal communication (wohoo no emails)
+* If you have never used Teams, it's pretty easy to use, but here is a quick [intro video](https://youtu.be/2Ojm-SkL_zE)
+* Ask Nick Charron for an invite to the team. Nick will need your email address to add you.  If you are using an email address not on the uwaterloo.ca domain, you will appear as a guest.
+* All channels are private by default, meaning that you will need to communicate with Nick to join channels that are relevant to you.
 
-### Google Calendar
-* We have our own Beam Robotics Google calendar where we add all events/meetings
-* Please request access from one of the founders on your first day to view all Beam events
+#### Calendar
+* Calendars and events are also managed through Teams.  Teams events are created in the Calendar tab.
 * If you schedule any meetings, please add them to this calendar and add a location
+* You can invite individuals to a meeting, or you can include a channel.  Only include private channels, as the inclusion of a public channel will send an email to every single member of the SDIC team.
 
-### Basecamp
-* We use Basecamp for high level project management
-* Here is an [introduction video](https://youtu.be/su5xAZHF114) to Basecamp
-* Since Github is also used to track tasks, Basecamp should be used for tasks which:
-   * Will be more than 3 weeks in duration
-   * Have many sub-tasks
-   * Are not programming tasks (e.g., getting ready for demos, organisational tasks, hardware work)
-* It is especially important to track all deadlines in Basecamp (make a project for each task that has a hard deadline)
-* It is also useful for documenting meetings, documenting task specific conversations (instead of Slack)
-* Ask any of the founders to add you to the Basecamp team. Once it has been installed, your account has been created an account, and you have joined our team, please spend a few minutes going through our projects/teams and getting familiar with everything. 
-* Basecamp can be installed on your phone and/or computer
+#### Project Management
+* Tasks are kept track of through Trello and GitHub issues, which integrate with Microsoft Teams.
+* Robotics - General has a Trello integration, which can be found under "Time Management" in the channel's nav bar.  Trello is a lightweight, web-based Kanban implementation.
+* GitHub issues are used to track codebase tasks, provide detailed information, get help, and link pull requests.  Further information on GitHub workflow is found below.
 
 ### Server (NAS) Access
 
@@ -36,8 +27,8 @@ All of our data is stored on the SDIC's Network Attached Storage. There is a Uni
 To use the NAS, make sure you are on the school network. If you are on campus and connected to Eduroam, SDIC_Robots or hardwired, you should be good. If you are off campus, you will need to connect to the network through VPN. See [UW's instructions](https://uwaterloo.ca/information-systems-technology/services/virtual-private-network-vpn) for connecting through VPN.
   
 Once you are on the network, you can connect to the server using one of the following addresses (along with your username and password):
-   * Windows: \\\sdiclab.uwaterloo.ca\Universal
-   * Ubuntu: smb://sdiclab.uwaterloo.ca/universal
+   * Windows: \\\sdiclabn.uwaterloo.ca\Universal
+   * Ubuntu: smb://sdiclabn.uwaterloo.ca/universal
 
 If asked for the Domain, use CIVIL
 
@@ -62,8 +53,8 @@ At this point, you should already be aware we use Github for all our code manage
    * There are instructions for installing beam_robotics and any other beam repository [here](https://github.com/BEAMRobotics/beam_robotics/wiki/Beam-Robotics-Installation-Guide)
 
 **Task Management with Github**
-   * We also use Github for task management / project management similar to Basecamp.
-   * The tasks we manage with github are very specific coding tasks. These tasks should be do-able within 1day to 3 weeks. If any one tasks would take longer than 3 weeks, it should be divided into sub-tasks and added to Basecamp.
+   * We also use Github Issues for task management / project management.
+   * The tasks we manage with GitHub are very specific coding tasks. These tasks should be do-able within 1day to 3 weeks. If any one tasks would take longer than 3 weeks, it should be divided into sub-tasks and added to Trello.
    * Each task should be tracked as follows:
       1. Create a new issue for the repo you are editing 
          * This issue should start with add or fix to denote whether the task is an enhancement or a bug fix (see top Fig. below)
