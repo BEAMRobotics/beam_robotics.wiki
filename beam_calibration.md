@@ -4,32 +4,34 @@ This module contains the camera and distortion models to model real world camera
 
 ## Classes
 
-### CameraModel (superclass)
+### CameraModel (Parent)
 
-`CameraModel` is the parent class to both the PinholeCamera and LadybugCamera. The class implements the main getters and setters. A camera model contains a distortion object which specifies how points in the image are distorted.
+`CameraModel` is the parent class to all camera models in libbeam. It provides implementations for common functionalities across models and methods for creating models from .json, .conf and from manual input. The class also has abstract methods that must be implemented separately by each model (relating to projection and backprojection)
 
-### LadybugCamera (subclass)
+### Ladybug (Subclass)
 
 `LadybugCamera` implements our CameraModel API using the SDK from Flir found here: https://www.flir.ca/products/ladybug-sdk/
 
-### PinholeCamera (subclass)
+### Radtan (Subclass)
 
-`PinholeCamera` is the primary camera model used in this module. The methods in this class utilize a specific distortion model to compute projections and back projections.
+The `Radtan` model utilizes the classic pinhole projection model and a separate distortion function to model radial and tangential distortion. https://www.mathworks.com/help/vision/ug/camera-calibration.html
 
-### Distortion (superclass)
+Parameters: `[fx, fy, cx, cy, k1, k2, p1, p2]`
 
-`Distortion` is a pure virtual class acting as superclass to Radtan and Equidistant.
+### KannalaBrandt (Subclass)
 
-### Radtan (subclass)
+`KannalaBrandt` implements the camera model proposed in: https://ieeexplore.ieee.org/document/1642666/;jsessionid=skL5qfmEEZ0OVxcnD29ayY7TpxHmQmihsFY_Z1a-6HioUfVdmXzI!-793196492
 
-`Radtan` is a subclass implementing the methods in Distortion.
+Parameters: `[fx, fy, cx, cy, k1, k2, k3, k4]`
 
-### Equidistant (subclass)
+### DoubleSphere (Subclass)
 
-`Equidistant` is a subclass implementing the methods in Distortion.
+`DoubleSphere` implements the camera model proposed in: https://arxiv.org/abs/1807.08957
+
+Parameters: `[fx, fy, cx, cy, epsilon, alpha]`
 
 ### Info
-The pinhole model with radial-tangential distortion is equivalent to OpenCV's model, and with equidistant distortion is equivalent to OpenCV's fisheye model.
+The Radtan model is equivalent to OpenCV's base camera model, and KannalaBrandt is equivalent to OpenCV's fisheye model.
 
 ## Example Use
 
@@ -87,16 +89,6 @@ int main() {
 }
 
 ```
-
-## Calibrate.py Usage
-
-`python Calibrator.py [camera_model] [height] [width] [frame_id]`
-
-camera_model = ["equidistant", "radtan"]
-
-height/width = dimensions of calibration board
-
-frame_id = name of camera being calibrated
 
 ## TfTree Object Usage
 
