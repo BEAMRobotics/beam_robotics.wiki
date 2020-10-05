@@ -4,6 +4,11 @@ This module contains the camera and distortion models to model real world camera
 
 ## Classes
 
+### CameraType (enum)
+
+An enum to keep track of camera types. Can take on the following values: 
+`{ RADTAN = 0, KANNALABRANDT, DOUBLESPHERE, LADYBUG }`
+
 ### CameraModel (Parent)
 
 `CameraModel` is the parent class to all camera models in libbeam. It provides implementations for common functionalities across models and methods for creating models from .json, .conf and from manual input. The class also has abstract methods that must be implemented separately by each model (relating to projection and backprojection)
@@ -39,30 +44,21 @@ The Radtan model is equivalent to OpenCV's base camera model, and KannalaBrandt 
 
 ```json
 {
-  "camera_type": "pinhole",
-  "date": "2018_12_20",
-  "method": "matlab",
-  "calibration": [
-    {
-      "cam_id": 0,
-      "image_width": 2048,
-      "image_height": 1536,
-      "frame_id": "F1_link",
-      "distortion_model": "radtan",
-      "intrinsics": [
-        2338.485520924695,
-        2333.0927287230647,
-        1002.8381839138167,
-        784.1498440053573
-      ],
-      "distortion_coefficients": [
-        -0.2294924671994032,
-        0.18008566892263364,
-        0,
-        -0.0005326294604360527,
-        -0.0004378797791316729
-      ]
-    }
+  "date": "2019-05-29",
+  "method": "opencv",
+  "camera_type": "KANNALABRANDT",
+  "image_width": 2048,
+  "image_height": 1536,
+  "frame_id": "F1_link",
+  "intrinsics": [
+    783.44463219576687,
+    783.68479107567089,
+    996.34300258081578,
+    815.47561902246832,
+    0.0052822823133193853,
+    0.0069435221311202099,
+    -0.0025332897347625323,
+    -0.0013896892385779631
   ]
 }
 ```
@@ -76,7 +72,7 @@ int main() {
   radtan_location.erase(radtan_location.end() - 14, radtan_location.end());
   radtan_location += "tests/test_data/F2.json";
   std::shared_ptr<beam_calibration::CameraModel> radtan =
-      beam_calibration::CameraModel::LoadJSON(radtan_location);
+      beam_calibration::CameraModel::Create(radtan_location);
 
   // Undistorting image
   std::string image_location = "test.png";
