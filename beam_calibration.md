@@ -72,14 +72,15 @@ int main() {
   radtan_location.erase(radtan_location.end() - 14, radtan_location.end());
   radtan_location += "tests/test_data/F2.json";
   std::shared_ptr<beam_calibration::CameraModel> radtan =
-      beam_calibration::CameraModel::Create(radtan_location);
+  beam_calibration::CameraModel::Create(radtan_location);
 
-  // Undistorting image
-  std::string image_location = "test.png";
-  cv::Mat image;
-  image = cv::imread(image_location, CV_LOAD_IMAGE_COLOR);
-  cv::Mat undistorted_image = equid->UndistortImage(image);
-  cv::imwrite("cpp_undistorted.png", undistorted_image);
+  // Projecting a point
+  Eigen::Vector3d point(10, 10, 10)
+  opt<Eigen::Vector2i> coords = radtan->ProjectPoint(point);
+  if (!coords.has_value()) { continue; }
+  uint16_t col = coords.value()(0, 0);
+  uint16_t row = coords.value()(1, 0);
+  cv::Vec3b color = image.at<cv::Vec3b>(row, col);
 
   return 0;
 }
