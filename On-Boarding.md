@@ -83,6 +83,15 @@ Once you are on the network, you can connect to the server using one of the foll
    * Windows: \\\sdiclabn.uwaterloo.ca\Universal
    * Ubuntu: smb://sdiclabn.uwaterloo.ca/universal
 
+Note: When connecting to the server on Ubuntu, you may encounter the following error: Unhandled error message: Failed to mount Windows 
+share: Connection timed out
+If this is the case:
+1. install samba: https://ubuntu.com/tutorials/install-and-configure-samba#2-installing-samba
+2. within /etc/samba/smb.conf enter:
+`[global]`
+`client min protocol = SMB3`
+`client max protocol = SMB3`
+
 If asked for the Domain, use CIVIL
 
 All temporary staff, please use the following credentials:
