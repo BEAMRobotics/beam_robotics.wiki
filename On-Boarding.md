@@ -84,7 +84,7 @@ Once you are on the network, you can connect to the server using one of the foll
    * Ubuntu: smb://sdiclabn.uwaterloo.ca/universal
 
 **Note:** When connecting to the server on Ubuntu, you may encounter the following error: 
-> Unhandled error message: Failed to mount Windows 
+> Unhandled error message: Failed to mount Windows
 > share: Connection timed out
 
 If this is the case:
