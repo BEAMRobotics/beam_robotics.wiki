@@ -23,3 +23,12 @@ The clang format git hook only formats new changes to the code. If you want to f
 * Go to  `edit -> preference -> install`
 * Search for `clang-format` and click `install`
 * After install, you should be able to go into `packages -> Clang Format` and hit `format`. Do this step with all your files you want to format.
+
+## Auto formatting with VS Code
+To format your existing code in VS code without any hidden settings folder, do the following: 
+* Open VS Code
+* Go to the 'Extensions' tab and click on the 'Manage' icon in the bottom right corner of the 'C/C++' extension (if this extension has not be installed, please install using VS code's Extensions Marketplace)
+* Go to 'Extension Settings'
+* Navigate to 'C_Cpp:Clang_format_fallback Style'
+* Within the space provided, enter 'Google'
+* After this, you may right-click anywhere in your document and select 'Format Document'
