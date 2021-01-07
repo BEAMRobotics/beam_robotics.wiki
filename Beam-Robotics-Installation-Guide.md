@@ -28,7 +28,8 @@ Before you install any beam code from github, you will need to set up an ssh key
 Note: There are currently two installs that are commented out in install.bash
 1. `install_gflags_from_source`
 2. `install_libwave`
-If ros-cartographer depends on (1.) and should be uncommented during its install. (2.) is a legacy library and is currently not in use. 
+
+ros-cartographer (an open-source SLAM solution) depends on (1.) and should be uncommented is ros-cartographer is to be installed. (2.) is a legacy library and is currently not in use. 
 
 ### Ros_drivers install to collect scans with inspector gadget  
 1. Clone the ros_drivers repo on the robot computer  
