@@ -31,4 +31,5 @@ To format your existing code in VS code without any hidden settings folder, do t
 * Go to 'Extension Settings'
 * Navigate to 'C_Cpp:Clang_format_fallback Style'
 * Within the space provided, enter 'Google'
+* Navigate to C_Cpp: Clang_format_sort Includes and set to 'false' (read docs on our header formatting)
 * After this, you may right-click anywhere in your document and select 'Format Document'
