@@ -77,18 +77,20 @@ At this point, you should already be aware we use Github for all our code manage
 
 All of our data is stored on the SDIC's Network Attached Storage. There is a Universal folder which is where we keep all shared data. Everyone should have access to this folder. If you are temporary staff, please ask Nick Charron for access to this folder. You will get a Guest username and password. 
 
-To use the NAS, make sure you are on the school network. If you are on campus and connected to Eduroam, SDIC_Robots or hardwired, you should be good. If you are off campus, you will need to connect to the network through VPN. See [UW's instructions](https://uwaterloo.ca/information-systems-technology/services/virtual-private-network-vpn) for connecting through VPN.
+To use the NAS, make sure you are on the school network. If you are on campus and connected to Eduroam, SDIC_Robots or hardwired, you should be good. If you are off campus, you will need to connect to the network through VPN. See [UW's instructions](https://uwaterloo.ca/information-systems-technology/services/virtual-private-network-vpn) for connecting through VPN. 
   
 Once you are on the network, you can connect to the server using one of the following addresses (along with your username and password):
    * Windows: \\\sdiclabn.uwaterloo.ca\Universal
    * Ubuntu: smb://sdiclabn.uwaterloo.ca/universal
-
+   
 **Note:** When connecting to the server on Ubuntu, you may encounter the following error: 
 > Unhandled error message: Failed to mount Windows
 > share: Connection timed out
 
 If this is the case:
    1. install samba: https://ubuntu.com/tutorials/install-and-configure-samba#2-installing-samba
+>   sudo apt-get update && sudo apt-get install samba
+
    2. within /etc/samba/smb.conf enter:
 >       [global]
 >       client min protocol = SMB3
