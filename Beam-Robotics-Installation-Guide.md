@@ -4,7 +4,7 @@ Beam Robotics contains installation scripts to automatically install and configu
    *  Beam Robotics full installation on robot (to work with hardware)
    *  Component install scripts
 
-**Note: Ubuntu 16.04 is required for installation. More recent versions are not compatible with our software.** 
+**Note: A computer with four or more processors and eight or more gigabytes of RAM is required. Ubuntu 16.04 is required for installation. More recent versions are not compatible with our software.** 
 
 ## General Recommendations
 
