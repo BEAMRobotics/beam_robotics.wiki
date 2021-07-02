@@ -23,12 +23,6 @@ Before you install any beam code from github, You will likely need to setup an s
    - E.g. `$ cd ~/projects/beam_robotics` if following recommended file structure
 3. Run `$ bash ./scripts/install.bash`
 
-Note: There are currently two installs that are commented out in install.bash
-1. `install_gflags_from_source`
-2. `install_libwave`
-
-ros-cartographer (an open-source SLAM solution outside of beam_robotics) depends on (1.) and should be uncommented if ros-cartographer is to be installed. (2.) is a legacy library and is currently not in use. 
-
 ### Ros_drivers install to collect scans with inspector gadget  
 1. Clone the ros_drivers repo on the robot computer  
 `$ git clone --recursive https://github.com/BEAMRobotics/ros_drivers.git`  
