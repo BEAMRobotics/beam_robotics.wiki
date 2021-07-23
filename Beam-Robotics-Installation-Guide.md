@@ -1,51 +1,42 @@
-Beam Robotics contains installation scripts to automatically install and configure the environment for certain packages. The currently supported automatic installation scripts can be divided into:
-   *  Beam Robotics full installation
-   *  Inspector gadget installation to collect scans
-   *  Beam Robotics full installation on robot (to work with hardware)
-   *  Component install scripts
+# Instruction for Installations
 
-**Note: A computer with four or more processors and eight or more gigabytes of RAM is required. Ubuntu 16.04 is required for installation. More recent versions are not compatible with our software.** 
+## Preliminary
 
-## General Recommendations
+### Minimum PC requirements
+A computer with four or more processors and eight or more gigabytes of RAM is required.
 
-1. Clone packages into a folder titled projects (e.g. `~/projects`)
-2. Clone any software required into a software folder (e.g. `~/software`). The automated install scripts used for beam robotics will store necessary software files in this location.
+### Supported Linux Distributions
+As with all robotics software development, Ubuntu is required. Our installation supports:
+1) Ubuntu 20.04, 18.04, and 16.04 for development machines (i.e. your laptop)
+2) Ubuntu 16.04 for beam robots. Support for newer versions of Ubuntu are in developement
 
-## Instruction for Installations
+### Required Apt Packages
+This installation guide assumes you have the following installed on your Ubuntu machine
+1) git
+`sudo apt-get install git`
+2) openssh-server (This is required when installing software on a beam robot) 
+`sudo apt install openssh-server`
 
+### SSH key
 Before you install any beam code from github, You will likely need to setup an ssh key on your computer. Follow Github's tutorials for [generating an SSH key](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and [adding an SSH key to your Github account](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account).
 
-### Beam Robotics full installation
-1. Clone the Beam Robotics repo somewhere on your machine using:  
+## Installation
+Beam Robotics contains installation scripts to automatically install and configure the environment for certain packages. The current installation procedure follows:
+1. Clone the `beam_robotics` repository into a folder titled projects (e.g. `~/projects`). The projects folder should be seen as a destination for other cloned repositories, though you are not required to follow this naming convention. 
 `$ git clone  --recursive git@github.com:BEAMRobotics/beam_robotics.git`
-   - It is recommended to clone this under a projects folder, so the location is: ~/projects/beam_robotics
-2. Navigate to the beam_robotics folder  
-   - E.g. `$ cd ~/projects/beam_robotics` if following recommended file structure
-3. Run `$ bash ./scripts/install.bash`
+2. Navigate to the `beam_robotics/scripts` folder 
+`$ cd ~/projects/beam_robotics/scripts/` if following recommended file structure
 
-### Ros_drivers install to collect scans with inspector gadget  
-1. Clone the ros_drivers repo on the robot computer  
-`$ git clone --recursive https://github.com/BEAMRobotics/ros_drivers.git`  
-   - It is recommended to clone this under a projects folder, so the location is: ~/projects/ros_drivers  
-2. Navigate to the ros_drivers folder  
-   - E.g. `$ cd ~/projects/ros_drivers` if following the recommended file structure  
-3. Run `$ bash ./scripts/install_ig.bash`  
+If installing on a development machine (i.e. your laptop)
+Run `$ bash install.bash`
 
-### Additional optional installations to improve the robot 
-1. **Robot Upstart:** setup the robot to automatically be able to drive on startup (via. <http://docs.ros.org/jade/api/robot_upstart/html/>)  
-`$ rosrun robot_upstart install husky_base/launch/base.launch`  
-Once robot_upstart is installed base.launch should launch on startup. It can also be controlled manually using:  
-`$ sudo service husky start`  
-`$ sudo service husky stop` 
+optional commandline flags for additional software installs include:
+`-p` installs pytorch
 
-### Beam Robotics full installation on robot (outdated)  
-1. Clone the Beam Robotics repo on the robot:  
-`$ git clone  --recursive https://github.com/BEAMRobotics/beam_robotics.git`  
-   - It is recommended to clone this under a projects folder, so the location is: ~/projects/beam_robotics  
-2. Navigate to the beam_robotics folder  
-   - E.g. `$ cd ~/projects/beam_robotics` if following recommended file structure  
-3. Run `$ bash ./scripts/install.bash robot`  
-   - The flag robot will tell the install script to install necessary requirements for working on the robot computer  
+If installing on a beam robot
+Run `$ bash install.bash -r BEAM_ROBOT`
+
+where `BEAM_ROBOT` is the name of beam robot. Currently, the following robots are supported: `ig2`
 
 ### Component install scripts (in development)
 * Each major component inside beam_robotics should have its own install script. 
