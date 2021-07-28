@@ -7,7 +7,7 @@ A computer with four or more processors and eight or more gigabytes of RAM is re
 
 ### Supported Linux Distributions
 As with all robotics software development, Ubuntu is required. Our installation supports:
-1. Ubuntu 20.04, 18.04, and 16.04 for development machines (i.e. your laptop)
+1. Ubuntu 18.04 and 16.04 for development machines (i.e. your laptop)
 2. Ubuntu 16.04 for beam robots. Support for newer versions of Ubuntu are in developement
 
 ### Required Apt Packages
