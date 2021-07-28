@@ -24,7 +24,7 @@ Before you install any beam code from github, You will likely need to setup an s
 Beam Robotics contains installation scripts to automatically install and configure the environment for certain packages. The current installation procedure follows:
 1. Clone the `beam_robotics` repository into a folder titled projects (e.g. `~/projects`). The projects folder should be seen as a destination for other cloned repositories, though you are not required to follow this naming convention. 
 - `$ git clone  --recursive git@github.com:BEAMRobotics/beam_robotics.git`
-2. Navigate to the `beam_robotics/scripts` folde. If following recommended file structure:
+2. Navigate to the `beam_robotics/scripts` folder. If following recommended file structure:
 - `$ cd ~/projects/beam_robotics/scripts/` 
 
 If installing on a development machine (i.e. your laptop):
