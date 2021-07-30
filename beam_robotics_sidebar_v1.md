@@ -18,7 +18,7 @@
    * [EKF SLAM](https://github.com/BEAMRobotics/beam_robotics/wiki/EKF_SLAM)
    * [LOAM](https://github.com/BEAMRobotics/beam_robotics/wiki/LOAM)
 * Calibration
-   * [Kalibr](https://github.com/BEAMRobotics/beam_robotics/wiki/Kalibr)
+   * [Calibration Procedure for Beam Robots](https://github.com/BEAMRobotics/beam_robotics/wiki/Beam-Robot-Calibration)
    * [Lidar Camera Calibration with Target](https://github.com/BEAMRobotics/beam_robotics/wiki/Lidar-Camera-Calibration-with-Target)
    * [Least Squares on Manifolds](https://github.com/BEAMRobotics/beam_robotics/wiki/Least-Squares-on-Manifolds-(LSOM))
 * Hardware Instructions
