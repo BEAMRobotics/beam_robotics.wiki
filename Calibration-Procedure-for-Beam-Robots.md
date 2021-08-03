@@ -1,8 +1,9 @@
 In Progress
 
-1. https://github.com/rpng/kalibr_allan
-2. https://github.com/ethz-asl/kalibr/wiki
-3. https://www.mathworks.com/help/lidar/ug/lidar-and-camera-calibration.html
+1. https://github.com/rpng/kalibr_allan (imu intrinsics)
+2. https://github.com/ethz-asl/kalibr/wiki (camera doublesphere model intrinsics, camer-to-imu extrinsics)
+3. https://www.mathworks.com/help/vision/ref/cameracalibrator-app.html (camera pinhole model intrinsics)
+4. https://www.mathworks.com/help/lidar/ug/lidar-and-camera-calibration.html (camer-to-lidar extrinsics)
 
 Old install notes for Kalibr
 
