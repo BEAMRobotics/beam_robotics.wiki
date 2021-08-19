@@ -81,6 +81,16 @@ Summary: if you initialize ros or ros::Time with the sim time to false, your tim
 
 Summary: if you set `/use_sim_time` to true before launching anything, you need to make sure you start the bag with the `--clock` argument before running any node, or else it will start your ros time at zero (if you do not run `ros::Time::init`) or to the clock time (if you do set `ros::Time::init`). If you run another node with the `ros::Time::init()` that node will still be at the current bag time. This shouldn't mess anything up.
 
+## Displaying current ROS time:
+
+If you are unsure of the current ROS time, or want to debug any issues that may be explained by the information above, there's two options to display the current ROS time:
+
+- From a node: Get the current ROS time in a node (preferable in a callback) using ros::Time::now(), then cout. 
+- From the terminal: You can directly output the current ROS time from the terminal by using the rostopic pub to publish the time, then echo it in another terminal 
+
+```
+rostopic pub -s -r 1 /current_ros_time std_msgs/Time 'now'
+```
 
 *Author: Nick Charron*
 
