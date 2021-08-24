@@ -12,10 +12,6 @@ Our technology is centered around automated 3D mapping on-board mobile robots (i
 
 Our platforms are equipped with various robotics sensors including lidars, visible-spectrum cameras, infrared-spectrum cameras, inertial measurement devices, global positioning systems, and wheel encoders.
 
-## Note on Intellectual Property:
-
-All code within the BEAMRobotics organization is owned by the founders: Nicholas Charron and Steve Phillips. Any person contributing to the code in this organization is therefore agreeing to share the rights of their contributions with the organization and its founders. For contributors that are University of Waterloo students, this has no conflicts with the University IP policies (see [Policy 73](https://uwaterloo.ca/secretariat/policies-procedures-guidelines/policies/policy-73-intellectual-property-rights)) since students own the rights to all IP created as a student, and can therefore share their IP rights as they choose. For non-students at the University of Waterloo, please consult your organization's IP policy to make sure you are able to contribute to this organization and share IP. 
-
 ## Useful links
 
 - Beam Robotics Map Viewer: https://beamrobotics.github.io/
