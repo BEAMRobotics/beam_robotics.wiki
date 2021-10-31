@@ -3,12 +3,13 @@
 ## Preliminary
 
 ### Minimum PC requirements
-A computer with four or more processors and eight or more gigabytes of RAM is required.
+1. four or more processors
+2. eight or more gigabytes of RAM
+
+It is recommended to have a hard drive with at least 60 GB of free space for development machines (i.e. your laptop) and 500 GB of free space for beam robots
 
 ### Supported Linux Distributions
-As with all robotics software development, Ubuntu is required. Our installation supports:
-1. Ubuntu 18.04 and 16.04 for development machines (i.e. your laptop)
-2. Ubuntu 16.04 for beam robots. Support for newer versions of Ubuntu are in developement
+As with all robotics software development, Ubuntu is required. Our installation currently supports Ubuntu 18.04 for development machines and beam robots. Support for Ubuntu 20.04 is in developement.
 
 ### Required Apt Packages
 This installation guide assumes you have the following installed on your Ubuntu machine
