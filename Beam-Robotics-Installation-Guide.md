@@ -14,12 +14,19 @@ As with all robotics software development, Ubuntu is required. Our installation 
 ### Required Apt Packages
 This installation guide assumes you have the following installed on your Ubuntu machine
 1. git
-- `sudo apt-get install git`
+- `sudo apt install git`
 2. openssh-server (This is required when installing software on a beam robot) 
 - `sudo apt install openssh-server`
 
 ### SSH key
 Before you install any beam code from github, You will likely need to setup an ssh key on your computer. Follow Github's tutorials for [generating an SSH key](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and [adding an SSH key to your Github account](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account).
+
+## Virtual Machine
+If you cannot install Ubuntu onto a development machine, we offer a simple virtual machine environment to develop within. The virtual machine is created in VirtualBox, which you may download [here](https://www.virtualbox.org/wiki/Downloads). Once downloaded and installed, download one of the virtual machines listed below
+1. [Ubuntu 18.04](https://drive.google.com/file/d/1uNCzi0sAxE97wPEnE78ljxLiyqb-yNk5/view?usp=sharing) 
+2. Ubuntu 20.04 (TBD)
+
+Virtual machines come with git and openssh-server, though you still need to run through the process of generating and adding an SSH key to your virtual machine.
 
 ## Installation
 Beam Robotics contains installation scripts to automatically install and configure the environment for certain packages. The current installation procedure follows:
