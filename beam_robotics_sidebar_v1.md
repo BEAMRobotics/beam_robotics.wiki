@@ -18,7 +18,6 @@
 * Calibration
    * [Calibration Procedure for Beam Robots](https://github.com/BEAMRobotics/beam_robotics/wiki/Calibration-Procedure-for-Beam-Robots)
    * [Lidar Camera Calibration with Target](https://github.com/BEAMRobotics/beam_robotics/wiki/Lidar-Camera-Calibration-with-Target)
-   * [Least Squares on Manifolds](https://github.com/BEAMRobotics/beam_robotics/wiki/Least-Squares-on-Manifolds-(LSOM))
 * Hardware Instructions
    * [Connecting to Robots](https://github.com/BEAMRobotics/beam_robotics/wiki/Connecting-to-Robots)
    * [IG System Clock Synchronization](https://github.com/BEAMRobotics/beam_robotics/wiki/System-Clock-Synchronization)
