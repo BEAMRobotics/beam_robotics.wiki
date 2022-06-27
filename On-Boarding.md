@@ -6,7 +6,7 @@ Welcome on board new Beamer! This page will help you learn everything you need t
 When on boarding, Alex Thoms will set you up with access to everything you need. You can reach him on slack or via email at adthoms@ucla.edu
 
 ## Google Drive
-Everything related to our research (with the exception of code) is stored in a shared UCLA google drive folder named [sri_lab](https://drive.google.com/drive/folders/1TKIdou8RNMLiDs5FIZoOEUqAVBobKboS?usp=sharing). UCLA staff/student's have unlimited upload storage, with guest uploads limited to their personal storage. According to IT, this should not be the case, though a fix has not yet surfaced.   
+Everything related to our research (with the exception of code) is stored in a shared UCLA google drive folder named [sri_lab](https://drive.google.com/drive/folders/1TKIdou8RNMLiDs5FIZoOEUqAVBobKboS?usp=sharing). Please see the [readme](https://drive.google.com/file/d/1-35PsumEKM3B1hVMbw9HFNWf5nE8_Q9Z/view?usp=sharing) for file naming and storage conventions. UCLA staff/student's have unlimited upload storage, with guest uploads limited to their personal storage. According to IT, this should not be the case, though a fix has not yet surfaced.   
 
 ## Slack
 Slack is used for all internal communication. Channel's are created on a per-project basis, with other channels serving admin or general purposes
