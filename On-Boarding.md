@@ -2,6 +2,21 @@
 
 Welcome on board new Beamer! This page will help you learn everything you need to get started here at Beam Robotics. We will go over the programs we use and how you can get access, the general software structure including how to contribute and how to access all our data, and our current approach to meetings. Please read through this carefully, do all the steps, and have a skim through this whole wiki. If you have any questions about the on-boarding process, please feel free to ask the founders (Steve, Evan, or Nick). Feedback will also be appreciated so we can make this process easier for future staff.
 
+## Owners and Admins
+When on boarding, Alex Thoms will set you up with access to everything you need. You can reach him on slack or via email at adthoms@ucla.edu
+
+## Google Drive
+Everything related to our research (with the exception of code) is stored in a shared UCLA google drive folder named [sri_lab](https://drive.google.com/drive/folders/1TKIdou8RNMLiDs5FIZoOEUqAVBobKboS?usp=sharing). UCLA staff/student's have unlimited upload storage, with guest uploads limited to their personal storage. According to IT, this should not be the case, though a fix has not yet surfaced.   
+
+## Slack
+Slack is used for all internal communication. Channel's are created on a per-project basis, with other channels serving admin or general purposes
+
+## Asana
+Asana is used for project management as it currently offers the most features for free. Since our lab is relatively small, project leads may choose to use Asana though sometimes its best to hold meetings and keep track of things on paper.
+
+## Matlab
+Matlab 2020a or later is required with the following [toolboxes](https://drive.google.com/file/d/1rvK4oXq7SL6JFhwHe_3XsN-BUEG5Z6dx/view?usp=sharing). Though Matlab is only required for a small component of our [calibration procedure](https://github.com/BEAMRobotics/beam_robotics/wiki/Calibration-Procedure-for-Beam-Robots), we recommend installing all toolboxes as these come in handy for course work and/or software prototyping.
+
 ## Microsoft Teams
 * We use Teams for all internal communication (wohoo no emails)
 * If you have never used Teams, it's pretty easy to use, but here is a quick [intro video](https://youtu.be/2Ojm-SkL_zE).
@@ -125,7 +140,6 @@ Meetings are divided into three main categories: stand-ups, project specific mee
 #### Whiteboard sessions
 * Whiteboard sessions are weekly learning opportunities intended to give the team a chance to learn about something new together.  Each week, a presenter is designated to pick a topic and present in a seminar format. 
 * Topics can include programming, methods, math, or anything that is relevant to people working on the team.
-
 
 ## Other Important Resources
    * [C++ writing guidelines ](https://github.com/BEAMRobotics/beam_robotics/wiki/CPP-Writing-Guidelines)
