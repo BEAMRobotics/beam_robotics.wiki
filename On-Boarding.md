@@ -1,44 +1,28 @@
 # On-Boarding
 
-Welcome on board new Beamer! This page will help you learn everything you need to get started here at Beam Robotics. We will go over the programs we use and how you can get access, the general software structure including how to contribute and how to access all our data, and our current approach to meetings. Please read through this carefully, do all the steps, and have a skim through this whole wiki. If you have any questions about the on-boarding process, please feel free to ask the founders (Steve, Evan, or Nick). Feedback will also be appreciated so we can make this process easier for future staff.
-
-## Owners and Admins
-When on boarding, Alex Thoms will set you up with access to everything you need. You can reach him on slack or via email at adthoms@ucla.edu
+This page will help you learn everything you need to get started. We will go over the programs we use and how you can get access, the general software structure including how to contribute and how to access all our data, and our current approach to project management. Please read through this carefully, do all the steps, and have a skim through this whole wiki. When on boarding, Alex Thoms will set you up with access to everything you need. You can reach him on slack or via email at adthoms@ucla.edu
 
 ## Google Drive
 Everything related to our research (with the exception of code) is stored in a shared UCLA google drive folder named [sri_lab](https://drive.google.com/drive/folders/1TKIdou8RNMLiDs5FIZoOEUqAVBobKboS?usp=sharing). Please see the [readme](https://drive.google.com/file/d/1-35PsumEKM3B1hVMbw9HFNWf5nE8_Q9Z/view?usp=sharing) for file naming and storage conventions. UCLA staff/student's have unlimited upload storage, with guest uploads limited to their personal storage. According to IT, this should not be the case, though a fix has not yet surfaced.   
 
 ## Slack
-Slack is used for all internal communication. Channel's are created on a per-project basis, with other channels serving admin or general purposes
+Slack is used for all internal communication. Channel's are created on a per-project basis, with other channels serving admin or general purposes.
 
 ## Asana
 Asana is used for project management as it currently offers the most features for free. Since our lab is relatively small, project leads may choose to use Asana though sometimes its best to hold meetings and keep track of things on paper.
 
 ## Matlab
-Matlab 2020a or later is required with the following [toolboxes](https://drive.google.com/file/d/1rvK4oXq7SL6JFhwHe_3XsN-BUEG5Z6dx/view?usp=sharing). Though Matlab is only required for a small component of our [calibration procedure](https://github.com/BEAMRobotics/beam_robotics/wiki/Calibration-Procedure-for-Beam-Robots), we recommend installing all toolboxes as these come in handy for course work and/or software prototyping.
+Matlab 2020a or later is required with the following [toolboxes](https://drive.google.com/file/d/1rvK4oXq7SL6JFhwHe_3XsN-BUEG5Z6dx/view?usp=sharing). Though Matlab is only required for a small component of our [calibration procedure](https://github.com/BEAMRobotics/beam_robotics/wiki/Calibration-Procedure-for-Beam-Robots), we recommend installing all toolboxes as these come in handy for course work and/or software prototyping. All UCLA staff/students are eligable for a [free license](https://softwarecentral.ucla.edu/matlab-getmatlab). For ease of use, we recommend installing MATLAB on Windows, as [installing MATLAB on ubuntu](https://www.mathworks.com/matlabcentral/answers/518584-how-do-i-install-on-ubuntu) requires root access and is rather cumbersome to develop in.
 
 ## Microsoft Teams
-* We use Teams for all internal communication (wohoo no emails)
-* If you have never used Teams, it's pretty easy to use, but here is a quick [intro video](https://youtu.be/2Ojm-SkL_zE).
-* Ask Nick Charron for an invite to the team. Nick will need your email address to add you.  If you are using an email address not on the uwaterloo.ca domain, you will appear as a guest.
-* All channels are private by default, meaning that you will need to communicate with Nick to join channels that are relevant to you.
-
-#### Calendar
-* Calendars and events are also managed through Teams.  Teams events integrate with Office, so you'll see the events in your Outlook calendar and will use the familiar invite system.
-* Teams events are created in the Calendar tab.  If you schedule any meetings, please add them to this calendar and add a location
-* You can invite individuals to a meeting, or you can include a channel.  Only include private channels, as the inclusion of a public channel will send an email to every single member of the SDIC team.
-
-#### Project Management
-* Tasks are kept track of through Trello and GitHub issues, which integrate with Microsoft Teams.
-* Robotics - General has a Trello integration, which can be found under "Time Management" in the channel's nav bar.  Trello is a lightweight, web-based Kanban implementation.
-* GitHub issues are used to track codebase tasks, provide detailed information, get help, and link pull requests.  Further information on GitHub workflow is found below.
+As a legacy to the SDIC lab at the University of Waterloo, we maintain communication for legacy projects on Microsoft Teams. Any project started at UCLA is maintained on Slack, with uWaterloo students added as guests. 
 
 ## Github
 
-At this point, you should already be aware we use Github for all our code management. You should also be a part of our BEAMRobotics Organization (if not, ask one of the founders to add you). This section will briefly go over some important things to know before starting to contribute.
+We use Github for all code management. Before contributing, please read through the follow subsections:
 
 **Organization of Repositories**
-   * The core repositories are all contained within the [beam_robotics](https://github.com/BEAMRobotics/beam_robotics) repo.
+   * Our core repositories are contained within the [beam_robotics](https://github.com/BEAMRobotics/beam_robotics) repository. This repository follows a [monorepo](https://en.wikipedia.org/wiki/Monorepo) structure, and all software developed within our stack **must** remain compatible with it. 
    * Make sure you are familiar with submodules before working with beam_robotics (See tut. [1](https://github.blog/2016-02-01-working-with-submodules/), [2](https://git-scm.com/book/en/v2/Git-Tools-Submodules))
    * The beam_robotics repo also contains [this Wiki](https://github.com/BEAMRobotics/beam_robotics/wiki). All instructions should be in this wiki and not in any other repository's wiki.
    * There are instructions for installing beam_robotics and any other beam repository [here](https://github.com/BEAMRobotics/beam_robotics/wiki/Beam-Robotics-Installation-Guide)
