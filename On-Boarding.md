@@ -18,34 +18,30 @@ Matlab 2020a or later is required with the following [toolboxes](https://drive.g
 As a legacy to the SDIC lab at the University of Waterloo, we maintain communication for legacy projects on Microsoft Teams. Any project started at UCLA is maintained on Slack, with uWaterloo students added as guests. 
 
 ## Github
-
 We use Github for all code management. Before contributing, please read through the follow subsections:
 
 **Organization of Repositories**
    * Our core repositories are contained within the [beam_robotics](https://github.com/BEAMRobotics/beam_robotics) repository. This repository follows a [monorepo](https://en.wikipedia.org/wiki/Monorepo) structure, and all software developed within our stack **must** remain compatible with it. 
    * Make sure you are familiar with submodules before working with beam_robotics (See tut. [1](https://github.blog/2016-02-01-working-with-submodules/), [2](https://git-scm.com/book/en/v2/Git-Tools-Submodules))
    * The beam_robotics repo also contains [this Wiki](https://github.com/BEAMRobotics/beam_robotics/wiki). All instructions should be in this wiki and not in any other repository's wiki.
-   * There are instructions for installing beam_robotics and any other beam repository [here](https://github.com/BEAMRobotics/beam_robotics/wiki/Beam-Robotics-Installation-Guide)
+   * There are instructions for installing beam_robotics on development machines and beam robots [here](https://github.com/BEAMRobotics/beam_robotics/wiki/Beam-Robotics-Installation-Guide)
 
 **Task Management with Github**
-   * We also use Github Issues for task management / project management.
-   * The tasks we manage with GitHub are very specific coding tasks. These tasks should be do-able within 1day to 3 weeks. If any one tasks would take longer than 3 weeks, it should be divided into sub-tasks and added to Trello.
+   * Github issues are used for task management / project management.
+   * These issues are coding specific and should be do-able within 1 day to 1 month. If any one task takes longer than 1 month, it should be divided into sub-tasks and added to Asana.
    * Each task should be tracked as follows:
-      1. Create a new issue for the repo you are editing 
-         * This issue should start with add or fix to denote whether the task is an enhancement or a bug fix (see top Fig. below)
-         * Each issue should be labelled accordingly and assigned to a project
-         * You also need to manage where each issue/task is in the project. Go to projects and make sure the task is under one of the following 4 categories: To Do, In Progress, Complete, Backlog (See middle Fig. below)
-         * You may need to create a new project, if so please add the 4 categories above and drag and drop your issue from the _Add cards_ section on the right (see lower Fig. below)
+      1. Create a new issue for the repo you are editing. This issue should start with an appropriate label from those currently available
       2. Open a new branch for each issue you are working on.
          * The branch should be named similar to your task and should start with add_ or fix_ (e.g., fix_transform_bug)
          * You can commit as much as you want to this branch
-      3. Create pull request to merge this branch to the master
-         * Only merge this branch to the master once you have completed the issue and performed testing (see testing section)
-         * All merges to master branches should be done by issuing a pull request
-         * The pull requests need to be reviewed by at least one person, so please assign someone you think is capable of reviewing the pull request
+      3. Create pull request to merge this branch to main
+         * Only merge this branch to main once you have completed the issue and performed testing (see testing section)
+         * All merges to main branches should be done by issuing a pull request
+         * The pull requests **need** to be reviewed by at least one person, so please assign someone you think is capable of reviewing the pull request
       4. Merge the branch
          * The reviewer will review the code, but it is up to the person who made the changes to merge the branch once reviewed
-         * Once the branch has been merged, delete the branch and update the task under projects to be in the _Complete_ column
+         * As these branches follow the _feature branch_ paradigm, we recommend to [squash and merge](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/about-pull-request-merges) the branch into main
+         * Once the branch has been merged, delete the branch and close the issue
 
 <p align="center">
 <kbd>
@@ -57,73 +53,12 @@ We use Github for all code management. Before contributing, please read through 
 <img src="https://github.com/BEAMRobotics/beam_robotics/blob/master/figures/Task_Tags.png" alt="Task Tags and Project" width="600"/>
 </kbd>
 </p>
-<p align="center">
-<kbd>
-<img src="https://github.com/BEAMRobotics/beam_robotics/blob/master/figures/Project.png" alt="Project" width="800"/>
-</kbd>
-</p>
 
 **Testing** 
-   * Testing is a crucial component of software development
+   * Testing is a crucial and necessary component of software development
    * Testing should be performed as much as possible **while** writing your code
-   * We understand that some code is hard to test (e.g., integration tests and system tests), so not all things need to be tested, but please consult one of the founders if you cannot think of an appropriate test for your work
-   * We use Catch2 for all of our testing, for more info see [here](https://github.com/catchorg/Catch2/blob/master/README.md)
-   * See libbeam for testing examples ([using with CMake](https://github.com/BEAMRobotics/libbeam/blob/master/beam_calibration/CMakeLists.txt), Example Test [1](https://github.com/BEAMRobotics/libbeam/blob/master/beam_calibration/tests/pinhole_test.cpp), [2](https://github.com/BEAMRobotics/libbeam/blob/master/beam_defects/tests/get_delam_test.cpp))
-
-   **Note** All code in libbeam needs to have tests
-
-## Server (NAS) Access
-
-All of our data is stored on the SDIC's Network Attached Storage. There is a Universal folder which is where we keep all shared data. Everyone should have access to this folder. If you are temporary staff, please ask Nick Charron for access to this folder. You will get a Guest username and password. 
-
-To use the NAS, make sure you are on the school network. If you are on campus and connected to Eduroam, SDIC_Robots or hardwired, you should be good. If you are off campus, you will need to connect to the network through VPN. See [UW's instructions](https://uwaterloo.ca/information-systems-technology/services/virtual-private-network-vpn) for connecting through VPN. 
-  
-Once you are on the network, you can connect to the server using one of the following addresses (along with your username and password):
-   * Windows: \\\sdiclabn.uwaterloo.ca\Universal
-   * Ubuntu: smb://sdiclabn.uwaterloo.ca/universal
-   
-**Note:** When connecting to the server on Ubuntu, you may encounter the following error: 
-> Unhandled error message: Failed to mount Windows
-> share: Connection timed out
-
-If this is the case:
-   1. install samba: https://ubuntu.com/tutorials/install-and-configure-samba#2-installing-samba
->   sudo apt-get update && sudo apt-get install samba
-
-   2. within /etc/samba/smb.conf enter:
->       [global]
->       client min protocol = SMB3
->       client max protocol = SMB3
-
-If asked for the Domain, use CIVIL
-
-All temporary staff, please use the following credentials:
-   * username: sdiccoop
-   * password: SD!Cl@b2019
-
-Please be careful to follow the same storage structure and file naming convention that is used. Spend some time looking around to get familiar with where/how everything is stored. You will find the following things stored on the NAS (among others):
-   * ROS bags
-   * Maps
-   * Videos
-   * Photos
-
-## Meetings
-
-Meetings are divided into three main categories: stand-ups, project specific meetings, and whiteboard sessions.
-
-#### Stand-ups
-* Stand-ups occur at the beginning of each week.  Stand-ups are high-level and meant to communicate information that is relevant to most or all of the team.  
-* Each person is expected to give a brief summary of what they're working on so everyone is aware of what's happening around the team, and blocks can be cleared up.
-* Stand-ups are short and to the point so people can get to work.
-
-#### Project specific meetings
-* Each project team within Robotics has a one hour time slot designated each week for a project specific meeting.  These meetings are attached to project channels, so you will receive invites based on your channel membership.
-* The team lead is responsible for communicating whether the meeting is necessary each week, and for leading the meeting.
-* These meetings are meant to keep the project on track and block out time each week that the team lead knows the whole team will be available.
-
-#### Whiteboard sessions
-* Whiteboard sessions are weekly learning opportunities intended to give the team a chance to learn about something new together.  Each week, a presenter is designated to pick a topic and present in a seminar format. 
-* Topics can include programming, methods, math, or anything that is relevant to people working on the team.
+   * Some code is hard to test (e.g., [integration tests](https://en.wikipedia.org/wiki/Integration_testing) and [system tests](https://en.wikipedia.org/wiki/System_testing)), so not all things need to be tested. However, any existing repositories with tests **must* be maintained and extended when new features are added. This is particularly true for **libbeam** as this is our publicly released library upon which all of our software depends.
+   * In libbeam, [Catch2](https://github.com/catchorg/Catch2/blob/master/README.md) is used for testing, though for newer projects we use [gtest](http://wiki.ros.org/gtest) as it has nice ROS integration.
 
 ## Other Important Resources
    * [C++ writing guidelines ](https://github.com/BEAMRobotics/beam_robotics/wiki/CPP-Writing-Guidelines)
