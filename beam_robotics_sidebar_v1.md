@@ -1,5 +1,5 @@
 * [Home](https://github.com/BEAMRobotics/beam_robotics/wiki)
-* [On-Boarding](https://github.com/BEAMRobotics/beam_robotics/wiki/On-Boarding)
+* [On-Boarding](https://github.com/BEAMRobotics/beam_robotics/wiki/Onboarding)
 * [Installation Guide](https://github.com/BEAMRobotics/beam_robotics/wiki/Beam-Robotics-Installation-Guide)
 * Inspection
 * Libbeam
