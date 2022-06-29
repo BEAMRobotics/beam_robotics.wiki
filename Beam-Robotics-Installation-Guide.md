@@ -11,7 +11,7 @@ Our installation guide is stream-lined between development machines (i.e. your l
 It is recommended to have a hard drive with at least 60 GB of free space for development machines (i.e. your laptop) and 500 GB of free space for beam robots
 
 ### Supported Linux Distributions
-As with all robotics software development, Ubuntu is required. Our installation currently supports Ubuntu 18.04 for development machines and beam robots. Support for Ubuntu 20.04 is in our future plans.
+As with all robotics software development, Ubuntu is required. Our installation currently supports [Ubuntu 18.04](https://drive.google.com/file/d/1-8YmiGDi6Y4bWAeHfP2Ni7uuDp2i1RZR/view?usp=sharing) for development machines and beam robots. Support for Ubuntu 20.04 is in our future plans.
 
 ### Required Apt Packages
 This installation guide assumes you have the following installed on your Ubuntu machine
@@ -25,7 +25,7 @@ sudo apt install git
 sudo apt install openssh-server
 ```
 
-Item 2 is required when installing software on beam robots
+Item 2 is required when installing software and working with beam robots
 
 ### SSH key
 Before you install any beam code from github, You will likely need to setup an ssh key on your computer. Follow Github's tutorials for [generating an SSH key](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and [adding an SSH key to your Github account](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account).
@@ -42,7 +42,7 @@ Beam Robotics contains installation scripts to automatically install and configu
 1. Clone the `beam_robotics` repository into a folder titled projects (e.g. `~/projects`). The projects folder should be seen as a destination for other cloned repositories, though you are not required to follow this naming convention. We also recommend creating a personal Dropbox account and mounting the Dropbox folder to your machine to act as an extra back-up layer (e.g. `~/Dropbox/projects`)
 
 ```
-$ git clone  --recursive git@github.com:BEAMRobotics/beam_robotics.git
+$ git clone --recursive git@github.com:BEAMRobotics/beam_robotics.git
 ```
 
 2. Navigate to the `beam_robotics/scripts` folder. If following recommended file structure:
@@ -56,7 +56,7 @@ If installing on a development machine (i.e. your laptop):
 ```
 $ bash install.bash
 ```
-optional commandline flags for additional software installs include: `-p` (installs pytorch)
+optional commandline flags for additional software installs include: `-p` (installs pytorch). These optional installations are not requied by the beam robotics stack, but do come in handy when working on other projects in the same software ecosystem.
 
 If installing on a beam robot:
 
@@ -67,7 +67,7 @@ $ bash install.bash -r BEAM_ROBOT
 where `BEAM_ROBOT` is the name of a beam robot. Currently, the following robots are supported: `ig2`
 
 ### Component install scripts (in development)
-* Each major component inside beam_robotics should have its own install script. 
+* Each package within the BEAMRobotics organization should have its own install script. 
 * If you want to install a single component without installing all of beam_robotics, clone that component and run the script using
 `$ bash scripts/install.sh`
 * The script should install all the dependencies you need for that component. Please open an issue in [beam_install_scripts](https://github.com/BEAMRobotics/beam_install_scripts) if that is not the case for the component you are trying to install.
