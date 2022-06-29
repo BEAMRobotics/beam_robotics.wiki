@@ -2,19 +2,10 @@
 
 # Welcome to the beam_robotics wiki!
 
-This wiki contains all the software used at Beam Robotics. From calibration, to mapping to damage detection. All code written by **Beamers** is to be contained here.
+This wiki provides instructions and high-level documentation for the entire Beam Robotics software stack, which is now maintained by the [SRI Lab](https://sri-lab.seas.ucla.edu/) at the University of California, Los Angeles. Beam Robotics began as a start-up company by past alumni [Nick Charron](https://github.com/nickcharron), [Steve Phillips](https://github.com/sjphilli), and [Evan McLaughlin](https://github.com/emmclaugh) and now serves as the core for future endeavours in our robotics research.
 
-## Who are we?
+## Affiliated Labs and Collaborators
 
-At Beam Robotics, we are a bunch of young, enthusiastic roboticists with domain expertise in a variety of civil engineering fields. The focus of our work is on building robotics platforms and sensor platforms for automated inspection of civil infrastructure. 
-
-Our technology is centered around automated 3D mapping on-board mobile robots (i.e, unmanned ground vehicles, unmanned surface vessels, unmanned aerial vehicles, unmanned rail mounted systems). We rely on advanced SLAM technologies for 3D mapping, along with machine learning and image processing techniques for automating inspection tasks (such as concrete crack detection/quantification, and change monitoring). 
-
-Our platforms are equipped with various robotics sensors including lidars, visible-spectrum cameras, infrared-spectrum cameras, inertial measurement devices, global positioning systems, and wheel encoders.
-
-## Useful links
-
-- Beam Robotics Map Viewer: https://beamrobotics.github.io/
 - Structural Dynamics Identification and Control (SDIC) Lab: http://www.civil.uwaterloo.ca/snarasim/
-- Inpsection of Infrastructure with Mobile Robotics: http://www.civil.uwaterloo.ca/snarasim/RoboticInspection.html
+- Toronto Robotics and AI Laboratory (TRAIL) Lab: https://www.trailab.utias.utoronto.ca/ 
 - Waterloo Autonomous Vehicles (WAVE) Lab: http://wavelab.uwaterloo.ca/
