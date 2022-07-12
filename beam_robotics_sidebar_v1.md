@@ -1,7 +1,6 @@
 * [Home](https://github.com/BEAMRobotics/beam_robotics/wiki)
 * [Onboarding](https://github.com/BEAMRobotics/beam_robotics/wiki/Onboarding)
 * [Installation Guide](https://github.com/BEAMRobotics/beam_robotics/wiki/Beam-Robotics-Installation-Guide)
-* Inspection
 * Libbeam
    * [beam\_calibration](https://github.com/BEAMRobotics/beam_robotics/wiki/beam_calibration)
    * [beam\_colorize](https://github.com/BEAMRobotics/beam_robotics/wiki/beam_colorize)
