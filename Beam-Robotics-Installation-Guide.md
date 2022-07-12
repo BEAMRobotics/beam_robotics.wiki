@@ -11,7 +11,7 @@ Our installation guide is stream-lined between development machines (i.e. your l
 It is recommended to have a hard drive with at least 60 GB of free space for development machines (i.e. your laptop) and 500 GB of free space for beam robots
 
 ### Supported Linux Distributions
-As with all robotics software development, Ubuntu is required. Our installation currently supports [Ubuntu 18.04](https://drive.google.com/file/d/1-8YmiGDi6Y4bWAeHfP2Ni7uuDp2i1RZR/view?usp=sharing) for development machines and beam robots. Support for Ubuntu 20.04 is in our future plans.
+As with all robotics software development, Ubuntu is required. Our installation currently supports [Ubuntu 18.04](https://releases.ubuntu.com/18.04/ubuntu-18.04.6-desktop-amd64.iso) for development machines and beam robots. Support for Ubuntu 20.04 is in our future plans.
 
 ### Required Apt Packages
 This installation guide assumes you have the following installed on your Ubuntu machine
@@ -39,15 +39,24 @@ Virtual machines come with git and openssh-server, though you still need to run 
 
 ## Installation
 Beam Robotics contains installation scripts to automatically install and configure the environment for certain packages. The current installation procedure follows:
-1. Clone the `beam_robotics` repository into a folder titled projects (e.g. `~/projects`). The projects folder should be seen as a destination for other cloned repositories, though you are not required to follow this naming convention. We also recommend creating a personal Dropbox account and mounting the Dropbox folder to your machine to act as an extra back-up layer (e.g. `~/Dropbox/projects`)
 
+0. We recommend creating a folder titled projects (e.g. `~/projects`). 
 ```
-$ git clone --recursive git@github.com:BEAMRobotics/beam_robotics.git
+mkdir -p ~/projects
+```
+The projects folder should be seen as a destination for other cloned repositories, though you are not required to follow this naming convention. We further recommend creating a personal Dropbox account and mounting the Dropbox folder to your machine to act as an extra back-up layer (e.g. `~/Dropbox/projects`). Once created, `cd` into the `~/projects` folder.
+```
+cd ~/projects
+```
+
+1. Clone the `beam_robotics` repository recursively.
+```
+git clone --recursive git@github.com:BEAMRobotics/beam_robotics.git
 ```
 
 2. Navigate to the `beam_robotics/scripts` folder. If following recommended file structure:
 ```
-$ cd ~/projects/beam_robotics/scripts/
+cd ~/projects/beam_robotics/scripts/
 ```
 
 If installing on a development machine (i.e. your laptop):
@@ -71,5 +80,3 @@ where `BEAM_ROBOT` is the name of a beam robot. Currently, the following robots 
 * If you want to install a single component without installing all of beam_robotics, clone that component and run the script using
 `$ bash scripts/install.sh`
 * The script should install all the dependencies you need for that component. Please open an issue in [beam_install_scripts](https://github.com/BEAMRobotics/beam_install_scripts) if that is not the case for the component you are trying to install.
-
-
