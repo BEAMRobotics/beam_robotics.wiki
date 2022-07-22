@@ -2,16 +2,14 @@
 
 Our calibration procedure centres around proven methods of extrinsic and intrinsic calibration methods for lidar, camera, and IMU sensors. The following external software is required to fully calibrate all sensors: 
 ```bash
-git clone https://github.com/rpng/kalibr_allan && \ 
+git clone git@github.com:BEAMRobotics/kalibr_allan.git && \ 
 git clone git@github.com:ethz-asl/kalibr.git
 ```
-
-
 
 # Procedure
 1. Intrinsic IMU calibration
 
-using `kalibr_allan`, follow **Experiment Steps** 1-4, paying attention to manual adjustments that need to be made to variables `mat_path` and `update_rate` in `../kalibr_allan/matlab/SCRIPT_allan_matparallel.m` and `titlestr` and  `mat_path` in `../kalibr_allan/matlab/SCRIPT_process_results.m`. Results output to console 
+using **kalibr_allan**, follow **Experiment Steps** 1-4 as outlined in the repository's [README.md](https://github.com/BEAMRobotics/kalibr_allan/blob/master/ReadMe.md), paying attention to manual adjustments that need to be made to variables `mat_path` and `update_rate` in `../kalibr_allan/matlab/SCRIPT_allan_matparallel.m` and `titlestr` and  `mat_path` in `../kalibr_allan/matlab/SCRIPT_process_results.m`. Upon completion of the previously mentioned steps, results output to console look like ...
 
 ```json
 {
