@@ -41,37 +41,37 @@ Virtual machines come with git and openssh-server, though you still need to run 
 Beam Robotics contains installation scripts to automatically install and configure the environment for certain packages. The current installation procedure follows:
 
 0. We recommend creating a folder titled projects (e.g. `~/projects`). 
-```
+```bash
 mkdir -p ~/projects
 ```
 The projects folder should be seen as a destination for other cloned repositories, though you are not required to follow this naming convention. We further recommend creating a personal Dropbox account and mounting the Dropbox folder to your machine to act as an extra back-up layer (e.g. `~/Dropbox/projects`). Once created, `cd` into the `~/projects` folder.
-```
+```bash
 cd ~/projects
 ```
 
 1. Clone the `beam_robotics` repository recursively.
-```
+```bash
 git clone --recursive git@github.com:BEAMRobotics/beam_robotics.git
 ```
 
 2. Navigate to the `beam_robotics/scripts` folder. If following recommended file structure:
-```
+```bash
 cd ~/projects/beam_robotics/scripts/
 ```
 
 If installing on a development machine (i.e. your laptop):
 
 3. Run:
-```
-$ bash install.bash
+```bash
+bash install.bash
 ```
 optional commandline flags for additional software installs include: `-p` (installs pytorch). These optional installations are not requied by the beam robotics stack, but do come in handy when working on other projects in the same software ecosystem.
 
 If installing on a beam robot:
 
 3. Run 
-```
-$ bash install.bash -r BEAM_ROBOT
+```bash
+bash install.bash -r BEAM_ROBOT
 ```
 where `BEAM_ROBOT` is the name of a beam robot. Currently, the following robots are supported: `ig2`
 
