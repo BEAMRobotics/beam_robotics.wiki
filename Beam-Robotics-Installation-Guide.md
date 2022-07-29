@@ -65,11 +65,18 @@ If installing on a development machine (i.e. your laptop):
 ```bash
 bash install.bash
 ```
-optional commandline flags for additional software installs include: `-p` (installs pytorch). These optional installations are not requied by the beam robotics stack, but do come in handy when working on other projects in the same software ecosystem.
+optional commandline flags for additional software installs include: `-g` (installs GTSAM); `-p` (installs pytorch). These optional installations are not requied by the beam robotics stack, but do come in handy when working on other projects in the same software ecosystem.
 
 If installing on a beam robot:
 
-3. Run 
+3a. Manually install `gdown` and reboot.
+
+```bash
+sudo apt install python-pip && pip install gdown && pip install --upgrade gdown && reboot
+```
+gdown is kept seperate from `install.bash` as it requires a system reboot to locate it.
+
+3b. Run 
 ```bash
 bash install.bash -r BEAM_ROBOT
 ```
