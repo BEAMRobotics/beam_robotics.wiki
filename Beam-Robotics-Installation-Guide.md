@@ -16,16 +16,21 @@ As with all robotics software development, Ubuntu is required. Our installation 
 ### Required Apt Packages
 This installation guide assumes you have the following installed on your Ubuntu machine
 1. git: 
-```
+```bash
 sudo apt install git
 ```
 
 2. openssh-server: 
-```
+```bash
 sudo apt install openssh-server
 ```
 
-Item 2 is required when installing software and working with beam robots
+3. gdown
+```bash
+sudo apt install python-pip && pip install gdown && pip install --upgrade gdown && reboot
+```
+
+Items 2 and 3 are required when installing software and working with beam robots
 
 ### SSH key
 Before you install any beam code from github, You will likely need to setup an ssh key on your computer. Follow Github's tutorials for [generating an SSH key](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and [adding an SSH key to your Github account](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account).
@@ -59,9 +64,8 @@ git clone --recursive git@github.com:BEAMRobotics/beam_robotics.git
 cd ~/projects/beam_robotics/scripts/
 ```
 
-If installing on a development machine (i.e. your laptop):
+3. If installing on a development machine (i.e. your laptop):
 
-3. Run:
 ```bash
 bash install.bash
 ```
@@ -69,18 +73,10 @@ optional commandline flags for additional software installs include: `-g` (insta
 
 If installing on a beam robot:
 
-3a. Manually install `gdown` and reboot.
-
-```bash
-sudo apt install python-pip && pip install gdown && pip install --upgrade gdown && reboot
-```
-gdown is kept seperate from `install.bash` as it requires a system reboot to locate it.
-
-3b. Run 
 ```bash
 bash install.bash -r BEAM_ROBOT
 ```
-where `BEAM_ROBOT` is the name of a beam robot. Currently, the following robots are supported: `ig2`
+where `BEAM_ROBOT` is the name of a beam robot. Currently, the following robots are supported: `ig-handle`, `ig2`, `pierre`
 
 4. Create a symbolic link for beam_robotics in your catkin workspace. If following recommended file structure:
 
