@@ -66,6 +66,6 @@ The above command will open an application window. On the far right you will see
     - Port 2369
 2. Ensure that the port number is set correctly in the launch file as well as on the web server of the lidar (enter IP address of Lidar into the browser when you are connected to the sensor to view web server settings)
 
-*Author: Nick Charron*
+*Author: Nick Charron and John Hateley*
 
-*Last Edited: 18 Feb 2019*
+*Last Edited: 08 Aug 2022*
