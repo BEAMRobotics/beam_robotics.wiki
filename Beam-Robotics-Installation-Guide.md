@@ -84,7 +84,7 @@ where `BEAM_ROBOT` is the name of a beam robot. Currently, the following robots 
 ln -s ~/projects/beam_robotics/ ~/catkin_ws/src/beam_robotics
 ```
 
-5. Open a new terminal (this automatically resources ~/catkin_ws/devel/setup.bash`) and build your catkin workspace. If following recommended file structure:
+5. Open a new terminal (this automatically resources `~/catkin_ws/devel/setup.bash`) and build your catkin workspace. If following recommended file structure:
 
 ```bash
 cd ~/catkin_ws/src && catkin build -j$NUM_PROCESSORS
