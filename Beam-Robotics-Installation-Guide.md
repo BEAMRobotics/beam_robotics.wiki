@@ -84,19 +84,13 @@ where `BEAM_ROBOT` is the name of a beam robot. Currently, the following robots 
 ln -s ~/projects/beam_robotics/ ~/catkin_ws/src/beam_robotics
 ```
 
-5. Build your catkin workspace. If following recommended file structure:
+5. Open a new terminal (this automatically resources ~/catkin_ws/devel/setup.bash`) and build your catkin workspace. If following recommended file structure:
 
 ```bash
-cd ~/catkin_ws/src && catkin build -j4
+cd ~/catkin_ws/src && catkin build -j$NUM_PROCESSORS
 ```
-where `-j4` specifies the number of processors to use, which we recommend to be no more than half of the total number of cores. For Ubuntu 18.04, your system may crash if you do not pass this command line argument.
+where `-j$NUM_PROCESSORS` specifies the number of processors to use and `$NUM_PROCESSORS` is equal to half of the number of processors available as written in `~/.bashrc`. For Ubuntu 18.04, your system may crash if you do not pass this command line argument.
 
-At this point, the scripts should be sucessfully installed into your Ubuntu machine. However, to actually execute programs you must first execute the following commands:
-```bash
-cd ~/catkin_ws && source devel/setup.bash
-```
-
-Now you will be able to execute any files within beam robotics.
 ### Component install scripts (in development)
 * Each package within the BEAMRobotics organization should have its own install script. 
 * If you want to install a single component without installing all of beam_robotics, clone that component and run the script using
