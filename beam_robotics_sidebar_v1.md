@@ -16,7 +16,6 @@
    * [LOAM](https://github.com/BEAMRobotics/beam_robotics/wiki/LOAM)
 * Calibration
    * [Calibration Procedure for Beam Robots](https://github.com/BEAMRobotics/beam_robotics/wiki/Calibration-Procedure-for-Beam-Robots)
-   * [Lidar Camera Calibration with Target](https://github.com/BEAMRobotics/beam_robotics/wiki/Lidar-Camera-Calibration-with-Target)
 * Hardware Instructions
    * [Connecting to Robots](https://github.com/BEAMRobotics/beam_robotics/wiki/Connecting-to-Robots)
    * [IG System Clock Synchronization](https://github.com/BEAMRobotics/beam_robotics/wiki/System-Clock-Synchronization)
