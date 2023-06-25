@@ -2,7 +2,7 @@
 
 ## Preliminary
 
-Our installation guide is stream-lined between development machines (i.e. your laptop) and beam robots (i.e. ig2, ig_handle, roben, pierre, etc.). This allows for seemless, conflict-free software development across all platforms.  
+Our installation guide makes the distinction between development machines (i.e. your laptop) and beam robots (i.e. ig2, ig_handle, roben, pierre, etc.). This allows for conflict-free software development across all platforms.  
 
 ### Minimum PC requirements
 1. four or more processors
@@ -11,7 +11,7 @@ Our installation guide is stream-lined between development machines (i.e. your l
 It is recommended to have a hard drive with at least 60 GB of free space for development machines (i.e. your laptop) and 500 GB of free space for beam robots
 
 ### Supported Linux Distributions
-As with all robotics software development, Ubuntu is required. Our installation currently supports [Ubuntu 18.04](https://releases.ubuntu.com/18.04/ubuntu-18.04.6-desktop-amd64.iso) for development machines and beam robots. Support for Ubuntu 20.04 is in our future plans.
+As with all robotics software development, Ubuntu is required. Our installation supports [Ubuntu 20.04](https://releases.ubuntu.com/focal/ubuntu-20.04.6-desktop-amd64.iso) for development machines and beam robots.
 
 ### Required Apt Packages
 This installation guide assumes you have the following installed on your Ubuntu machine
