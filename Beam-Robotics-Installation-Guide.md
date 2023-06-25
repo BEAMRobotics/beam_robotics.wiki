@@ -27,7 +27,7 @@ sudo apt install openssh-server
 
 3. gdown
 ```bash
-sudo apt install python-pip3 && pip3 install gdown && pip3 install --upgrade gdown && reboot
+sudo apt install python3-pip && pip3 install gdown && pip3 install --upgrade gdown && reboot
 ```
 
 Items 2 and 3 are required when installing software and working with beam robots
