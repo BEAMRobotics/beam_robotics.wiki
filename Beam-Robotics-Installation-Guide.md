@@ -27,7 +27,7 @@ sudo apt install openssh-server
 
 3. gdown
 ```bash
-sudo apt install python-pip && pip install gdown && pip install --upgrade gdown && reboot
+sudo apt install python-pip3 && pip3 install gdown && pip3 install --upgrade gdown && reboot
 ```
 
 Items 2 and 3 are required when installing software and working with beam robots
@@ -36,9 +36,7 @@ Items 2 and 3 are required when installing software and working with beam robots
 Before you install any beam code from github, You will likely need to setup an ssh key on your computer. Follow Github's tutorials for [generating an SSH key](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and [adding an SSH key to your Github account](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account).
 
 ## Virtual Machine
-If you cannot install Ubuntu onto a development machine or you are testing our installation scripts, we offer a simple virtual machine environment to develop within. The virtual machine is created in VirtualBox, which you may download [here](https://www.virtualbox.org/wiki/Downloads). Once downloaded and installed, download one of the virtual machines listed below
-1. [Ubuntu 18.04](https://drive.google.com/file/d/1c2TcTd-GWshLHG7keqTDzkYxw16iwL_W/view?usp=sharing) 
-2. Ubuntu 20.04 (TBD)
+If you cannot install Ubuntu onto a development machine or you are testing our installation scripts, we offer a simple virtual machine environment to develop within. The virtual machine is created in VirtualBox, which you may download [here](https://www.virtualbox.org/wiki/Downloads). Once downloaded and installed, download the Ubuntu 20.04 virtual machine [here](https://drive.google.com/file/d/1SmlSTITaYlFtmbQpzl8hzuoUF-pSsBbr/view?usp=sharing)
 
 Virtual machines come with git and openssh-server, though you still need to run through the process of generating and adding an SSH key to your virtual machine.
 
